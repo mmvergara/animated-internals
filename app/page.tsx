@@ -116,8 +116,8 @@ function Footer() {
             href={SITE.github}
             target="_blank"
             rel="noreferrer"
-            aria-label="mmvergara on GitHub"
-            title="mmvergara on GitHub"
+            aria-label="Animated Internals on GitHub"
+            title="Animated Internals on GitHub"
             className="hover:text-ink"
           >
             <svg
@@ -149,13 +149,13 @@ const JSON_LD = {
   name: SITE.name,
   url: SITE.url,
   description: SITE.description,
-  author: { "@type": "Person", name: "mmvergara", url: SITE.github },
+  author: { "@type": "Person", name: "mmvergara", url: "https://github.com/mmvergara" },
   hasPart: COURSES.map((course) => ({
     "@type": "Course",
     name: course.title,
     description: course.summary,
     url: course.url,
-    provider: { "@type": "Person", name: "mmvergara", url: SITE.github },
+    provider: { "@type": "Person", name: "mmvergara", url: "https://github.com/mmvergara" },
   })),
 }
 

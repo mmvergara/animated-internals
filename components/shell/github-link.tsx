@@ -8,8 +8,8 @@ export function GitHubLink({ className }: { className?: string }) {
       href={SITE.github}
       target="_blank"
       rel="noreferrer"
-      aria-label="mmvergara on GitHub"
-      title="mmvergara on GitHub"
+      aria-label="Animated Internals on GitHub"
+      title="Animated Internals on GitHub"
       className={cn(
         "grid size-9 place-items-center rounded-md border border-edge bg-surface text-ink-2 transition-colors duration-120 ease-ui hover:bg-surface-2 hover:text-ink",
         className
