@@ -1,5 +1,7 @@
 import type { StaticImageData } from "next/image"
 
+import eventLoopDark from "@/public/courses/how-event-loop-works/lesson-dark.png"
+import eventLoopLight from "@/public/courses/how-event-loop-works/lesson-light.png"
 import agentsDark from "@/public/courses/inside-ai-agents/lesson-dark.png"
 import agentsLight from "@/public/courses/inside-ai-agents/lesson-light.png"
 import reactDark from "@/public/courses/how-react-works/lesson-dark.png"
@@ -17,6 +19,26 @@ export type Course = {
 
 /** Deployed courses, newest first. */
 export const COURSES: Course[] = [
+  {
+    slug: "how-event-loop-works",
+    title: "How the Event Loop Works",
+    summary:
+      "Watch JavaScript decide what runs next: the call stack, tasks and microtasks, promises, rendering, Node's phases, the thread pool and workers.",
+    modules: [
+      "The stack and the runtime",
+      "Tasks and the loop",
+      "Microtasks and promises",
+      "In the browser",
+      "Node's event loop",
+      "Off the main thread",
+    ],
+    url: "https://how-event-loop-works.vercel.app",
+    shot: {
+      light: eventLoopLight,
+      dark: eventLoopDark,
+      alt: "A Lesson from How the Event Loop Works: the Stage with the Call stack, the Runtime, the Task and Microtask queues and the code below",
+    },
+  },
   {
     slug: "inside-ai-agents",
     title: "Inside AI Agents",
@@ -63,7 +85,6 @@ export const COURSES: Course[] = [
 
 /** Courses in progress, shown as titles only until they deploy. */
 export const UPCOMING: string[] = [
-  "How the Event Loop Works",
   "How LLMs Work",
   "How Git Works",
   "How Containers Work",
