@@ -24,6 +24,7 @@ This repo is the home page that lists every course and links to its live site.
 
 ## Courses
 
+- [How LLMs Work](https://learn-how-llms-work.vercel.app): from your text to the next Token, inside a large language model.
 - [How the Event Loop Works](https://how-event-loop-works.vercel.app): how JavaScript decides what runs next, in Node and the browser.
 - [Inside AI Agents](https://inside-ai-agents.vercel.app): every Message between your code, the Model and its Tools.
 - [How React Works](https://learn-how-react-works.vercel.app): React rendering, diffing and committing, Step by Step.

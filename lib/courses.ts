@@ -2,6 +2,8 @@ import type { StaticImageData } from "next/image"
 
 import eventLoopDark from "@/public/courses/how-event-loop-works/lesson-dark.png"
 import eventLoopLight from "@/public/courses/how-event-loop-works/lesson-light.png"
+import llmsDark from "@/public/courses/how-llms-work/lesson-dark.png"
+import llmsLight from "@/public/courses/how-llms-work/lesson-light.png"
 import agentsDark from "@/public/courses/inside-ai-agents/lesson-dark.png"
 import agentsLight from "@/public/courses/inside-ai-agents/lesson-light.png"
 import reactDark from "@/public/courses/how-react-works/lesson-dark.png"
@@ -19,6 +21,27 @@ export type Course = {
 
 /** Deployed courses, newest first. */
 export const COURSES: Course[] = [
+  {
+    slug: "how-llms-work",
+    title: "How LLMs Work",
+    summary:
+      "Follow your text through a large language model: Tokens, embeddings, attention, the transformer block, sampling and fast generation.",
+    modules: [
+      "What a language model does",
+      "Tokens",
+      "Embeddings",
+      "Attention",
+      "The transformer block",
+      "Picking the next token",
+      "Generating fast",
+    ],
+    url: "https://learn-how-llms-work.vercel.app",
+    shot: {
+      light: llmsLight,
+      dark: llmsDark,
+      alt: "A Lesson from How LLMs Work: a Step guide, two grids of attention scores and weights on the Stage, and the Python below",
+    },
+  },
   {
     slug: "how-event-loop-works",
     title: "How the Event Loop Works",
@@ -85,7 +108,6 @@ export const COURSES: Course[] = [
 
 /** Courses in progress, shown as titles only until they deploy. */
 export const UPCOMING: string[] = [
-  "How LLMs Work",
   "How Git Works",
   "How Containers Work",
 ]
