@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16 24 224 224">
+  <style>
+    .top { fill: #407e39; stroke: #407e39; }
+    .mid { fill: #84ba64; stroke: #84ba64; }
+    .base { fill: #f2f4f3; stroke: #f2f4f3; }
+    g { stroke-width: 3; stroke-linejoin: round; }
+  </style>
+  <g class="base">
+    <path d="M224 170L176 211.57L80 211.57L32 170L32 186L80 227.57L176 227.57L224 186Z"/>
+    <path d="M224 170L176 211.57L80 211.57L32 170L80 128.43L176 128.43Z"/>
+  </g>
+  <g class="mid">
+    <path d="M224 128L176 169.57L80 169.57L32 128L32 144L80 185.57L176 185.57L224 144Z"/>
+    <path d="M224 128L176 169.57L80 169.57L32 128L80 86.43L176 86.43Z"/>
+  </g>
+  <g class="top">
+    <path d="M224 86L176 127.57L80 127.57L32 86L32 102L80 143.57L176 143.57L224 102Z"/>
+    <path d="M224 86L176 127.57L80 127.57L32 86L80 44.43L176 44.43Z"/>
+  </g>
+</svg>

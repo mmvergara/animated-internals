@@ -11,6 +11,7 @@ export function GET() {
     summary: c.summary,
     url: c.url,
     iconUrl: `${SITE.url}/courses/${c.slug}/icon.svg`,
+    iconDarkUrl: `${SITE.url}/courses/${c.slug}/icon-dark.svg`,
   }))
   return Response.json(
     { courses },
