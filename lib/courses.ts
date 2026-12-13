@@ -12,6 +12,23 @@ export type Course = {
 /** Deployed courses, newest first. */
 export const COURSES: Course[] = [
   {
+    slug: "how-mattpocock-skills-work",
+    title: "How Matt Pocock's Skills Work",
+    summary:
+      "Follow an idea through Matt Pocock's agent skills: grilling, a shared language, specs, tickets, test-driven implementation and code review.",
+    modules: [
+      "The toolkit",
+      "Grilling: align before you build",
+      "From spec to merged code",
+      "Closing the loop",
+      "On-ramps",
+      "Codebase health",
+      "Phase boundaries",
+    ],
+    url: "https://how-mattpocock-skills-work.vercel.app",
+    shotAlt: "A Lesson from How Matt Pocock's Skills Work: a Step guide beside an animated Stage",
+  },
+  {
     slug: "how-containers-work",
     title: "How Containers Work",
     summary:
