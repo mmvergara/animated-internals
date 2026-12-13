@@ -60,7 +60,7 @@ function CourseRow({ course }: { course: Course }) {
                 rel="noreferrer"
                 tabIndex={-1}
                 aria-hidden="true"
-                className="block aspect-[16/10] overflow-hidden rounded-md border border-edge-strong transition-[translate,box-shadow] duration-240 ease-ui hover:-translate-y-1 hover:shadow-soft"
+                className="block aspect-[16/10] overflow-hidden rounded-md border border-edge-strong transition-shadow duration-240 ease-ui hover:shadow-soft"
               >
                 <Shot course={course} screen={screen} sizes="(min-width: 1024px) 280px, 45vw" />
               </a>
