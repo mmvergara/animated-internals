@@ -12,7 +12,7 @@ Animated, step-by-step courses on how the tools you use every day work underneat
 <a href="https://animated-internals.vercel.app">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./public/screens/home-dark.png" />
-    <img src="./public/screens/home-light.png" width="840" alt="The Animated Internals home page: the headline beside a tilted stack of course screenshots, with the course list below" />
+    <img src="./public/screens/home-light.png" width="840" alt="The Animated Internals home page: the headline beside scrolling columns of course screenshots, with the course list below" />
   </picture>
 </a>
 
@@ -20,7 +20,7 @@ Animated, step-by-step courses on how the tools you use every day work underneat
 
 Most explanations of how software works stop at a diagram and a rule to memorise. Each course here follows one technology from the code you write to what happens underneath, and animates it one Step at a time, so you watch a promise wait in the Microtask queue or a React render reach the DOM instead of taking it on faith.
 
-This repo is the home page that lists every course and links to its live site.
+This repo is the home page that lists every course and links to its live site. Each course row opens to show its home page and a lesson, loaded straight from that course's own site and cached by the image optimizer, so no screenshot is copied here.
 
 ## Courses
 
@@ -34,8 +34,16 @@ This repo is the home page that lists every course and links to its live site.
 ```bash
 pnpm install
 pnpm dev     # http://localhost:3000
-pnpm check   # lint, typecheck, build
+pnpm check   # lint, typecheck, test, build
 ```
+
+## Adding a course
+
+1. Add it to `COURSES` in `lib/courses.ts` (slug, title, summary, url, Modules, screenshot alt text).
+2. Put its mark in `public/courses/<slug>/icon.svg` and `icon-dark.svg`.
+3. Make sure the course site serves `/screens/lesson-light.png`, `lesson-dark.png`, `home-light.png` and `home-dark.png` (2880×1800).
+
+The hero columns, image domains and `/api/courses` all follow from `COURSES`.
 
 ## License
 

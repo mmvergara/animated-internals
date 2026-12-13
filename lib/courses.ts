@@ -1,14 +1,3 @@
-import type { StaticImageData } from "next/image"
-
-import eventLoopDark from "@/public/courses/how-event-loop-works/lesson-dark.png"
-import eventLoopLight from "@/public/courses/how-event-loop-works/lesson-light.png"
-import llmsDark from "@/public/courses/how-llms-work/lesson-dark.png"
-import llmsLight from "@/public/courses/how-llms-work/lesson-light.png"
-import agentsDark from "@/public/courses/inside-ai-agents/lesson-dark.png"
-import agentsLight from "@/public/courses/inside-ai-agents/lesson-light.png"
-import reactDark from "@/public/courses/how-react-works/lesson-dark.png"
-import reactLight from "@/public/courses/how-react-works/lesson-light.png"
-
 export type Course = {
   slug: string
   title: string
@@ -16,7 +5,8 @@ export type Course = {
   /** Module titles, in the order the Course teaches them. */
   modules: string[]
   url: string
-  shot: { light: StaticImageData; dark: StaticImageData; alt: string }
+  /** Alt text for the Lesson screenshot the Course's own site serves at `/screens/lesson-{light,dark}.png`. */
+  shotAlt: string
 }
 
 /** Deployed courses, newest first. */
@@ -36,11 +26,7 @@ export const COURSES: Course[] = [
       "Generating fast",
     ],
     url: "https://learn-how-llms-work.vercel.app",
-    shot: {
-      light: llmsLight,
-      dark: llmsDark,
-      alt: "A Lesson from How LLMs Work: a Step guide, two grids of attention scores and weights on the Stage, and the Python below",
-    },
+    shotAlt: "A Lesson from How LLMs Work: a Step guide, two grids of attention scores and weights on the Stage, and the Python below",
   },
   {
     slug: "how-event-loop-works",
@@ -56,11 +42,7 @@ export const COURSES: Course[] = [
       "Off the main thread",
     ],
     url: "https://how-event-loop-works.vercel.app",
-    shot: {
-      light: eventLoopLight,
-      dark: eventLoopDark,
-      alt: "A Lesson from How the Event Loop Works: the Stage with the Call stack, the Runtime, the Task and Microtask queues and the code below",
-    },
+    shotAlt: "A Lesson from How the Event Loop Works: the Stage with the Call stack, the Runtime, the Task and Microtask queues and the code below",
   },
   {
     slug: "inside-ai-agents",
@@ -76,11 +58,7 @@ export const COURSES: Course[] = [
       "Multi-agent",
     ],
     url: "https://inside-ai-agents.vercel.app",
-    shot: {
-      light: agentsLight,
-      dark: agentsDark,
-      alt: "A Lesson from Inside AI Agents: the animated Stage with the agent loop code beside it",
-    },
+    shotAlt: "A Lesson from Inside AI Agents: the animated Stage with the agent loop code beside it",
   },
   {
     slug: "how-react-works",
@@ -98,11 +76,7 @@ export const COURSES: Course[] = [
       "Server",
     ],
     url: "https://learn-how-react-works.vercel.app",
-    shot: {
-      light: reactLight,
-      dark: reactDark,
-      alt: "A Lesson from How React Works: a Step guide, the animated Stage and the code panel",
-    },
+    shotAlt: "A Lesson from How React Works: a Step guide, the animated Stage and the code panel",
   },
 ]
 

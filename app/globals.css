@@ -228,32 +228,36 @@
   line-height: 0.98;
 }
 
-/* Hero Stage: live courses as panels on a tilted floor. */
-.stage-scene {
-  perspective: 1800px;
+/* Hero: looping vertical reels of Courses, alternate columns in opposite directions. */
+.columns-mask {
+  mask-image: linear-gradient(transparent, black 12%, black 88%, transparent);
 }
-.stage-floor {
-  transform-style: preserve-3d;
-  transform: rotateX(52deg) rotateZ(-38deg);
-}
-.stage-panel {
-  left: calc(var(--i) * 36%);
-  top: calc(var(--i) * 30%);
-  transform: translateZ(calc(var(--i) * 50px));
-  box-shadow: -18px 24px 40px -18px rgb(0 0 0 / 0.35);
-  transition:
-    transform 240ms var(--ease-ui),
-    box-shadow 240ms var(--ease-ui);
-}
-.stage-panel:hover,
-.stage-panel:focus-visible {
-  transform: translateZ(calc(var(--i) * 50px + 36px));
-  box-shadow: -30px 40px 50px -20px rgb(0 0 0 / 0.4);
-}
+.column-up { animation: column-up 30s linear infinite; }
+.column-down { animation: column-up 30s linear infinite reverse; }
+.column-up:hover, .column-down:hover { animation-play-state: paused; }
+@keyframes column-up { to { transform: translateY(-50%); } }
 
 @layer base {
   button:not(:disabled),
   [role="button"]:not(:disabled) {
     cursor: pointer;
   }
+}
+
+/* Course rows: open and close the details smoothly where the browser can animate to auto height. */
+.course-row {
+  interpolate-size: allow-keywords;
+}
+.course-row::details-content {
+  block-size: 0;
+  opacity: 0;
+  overflow-y: clip;
+  transition:
+    block-size 360ms var(--ease-ui),
+    opacity 240ms var(--ease-ui),
+    content-visibility 360ms allow-discrete;
+}
+.course-row[open]::details-content {
+  block-size: auto;
+  opacity: 1;
 }
