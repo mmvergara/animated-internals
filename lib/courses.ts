@@ -12,6 +12,23 @@ export type Course = {
 /** Deployed courses, newest first. */
 export const COURSES: Course[] = [
   {
+    slug: "how-containers-work",
+    title: "How Containers Work",
+    summary:
+      "Watch Images get built, Containers start and Pods find a Node: namespaces, cgroups, Layers, networking and Kubernetes scheduling.",
+    modules: [
+      "What a container is",
+      "Images",
+      "Running containers",
+      "Container networking",
+      "Kubernetes basics",
+      "Kubernetes scheduling",
+      "Kubernetes networking",
+    ],
+    url: "https://how-containers-work.vercel.app",
+    shotAlt: "A Lesson from How Containers Work: a Step guide, the Layer stack on the Stage and the Dockerfile below",
+  },
+  {
     slug: "how-llms-work",
     title: "How LLMs Work",
     summary:
@@ -83,5 +100,4 @@ export const COURSES: Course[] = [
 /** Courses in progress, shown as titles only until they deploy. */
 export const UPCOMING: string[] = [
   "How Git Works",
-  "How Containers Work",
 ]
