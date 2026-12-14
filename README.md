@@ -44,6 +44,7 @@ pnpm check   # lint, typecheck, test, build
 1. Add it to `COURSES` in `lib/courses.ts` (slug, title, summary, url, Modules, screenshot alt text).
 2. Put its mark in `public/courses/<slug>/icon.svg` and `icon-dark.svg`.
 3. Make sure the course site serves `/screens/lesson-light.png`, `lesson-dark.png`, `home-light.png` and `home-dark.png` (2880×1800).
+4. Optional: serve a 10-second, 640×400 clip of its animation at `/screens/stage.mp4` and set `stageVideo: true`; the hero plays it over the screenshot.
 
 The hero columns, image domains and `/api/courses` all follow from `COURSES`.
 

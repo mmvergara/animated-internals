@@ -7,6 +7,8 @@ export type Course = {
   url: string
   /** Alt text for the Lesson screenshot the Course's own site serves at `/screens/lesson-{light,dark}.png`. */
   shotAlt: string
+  /** The Course's site serves a looping clip of its Stage at `/screens/stage.mp4`. */
+  stageVideo?: true
 }
 
 /** Deployed courses, newest first. */
@@ -95,6 +97,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "how-event-loop-works",
+    stageVideo: true,
     title: "How the Event Loop Works",
     summary:
       "Watch JavaScript decide what runs next: the call stack, tasks and microtasks, promises, rendering, Node's phases, the thread pool and workers.",
@@ -112,6 +115,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "inside-ai-agents",
+    stageVideo: true,
     title: "Inside AI Agents",
     summary:
       "Follow every Message between your code, the Model and its Tools: model calls, the agent loop, tools, context, RAG, MCP and sub-agents.",
@@ -129,6 +133,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "how-react-works",
+    stageVideo: true,
     title: "How React Works",
     summary:
       "Watch React render, diff and commit: JSX, rendering, reconciliation, state, hooks and effects, with the component's code beside every Step.",

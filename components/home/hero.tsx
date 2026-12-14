@@ -3,6 +3,7 @@ import { ArrowDownIcon } from "lucide-react"
 import type { Course } from "@/lib/courses"
 
 import { Mark, Shot } from "./course-media"
+import { StageVideo } from "./stage-video"
 
 const LEDE =
   "Each Course follows one technology from the code you write to what happens underneath, one animated Step at a time, with the code beside every Step."
@@ -56,8 +57,9 @@ export function Hero({ courses }: { courses: Course[] }) {
                     tabIndex={copy ? -1 : undefined}
                     className="block pb-3"
                   >
-                    <div className="aspect-[16/10] overflow-hidden rounded-lg border border-edge-strong bg-surface">
+                    <div className="relative aspect-[16/10] overflow-hidden rounded-lg border border-edge-strong bg-surface">
                       <Shot course={course} sizes="(min-width: 1024px) 300px, 45vw" />
+                      {course.stageVideo && <StageVideo src={`${course.url}/screens/stage.mp4`} />}
                     </div>
                     <span className="mt-1.5 flex items-center gap-1.5 text-[11px] font-bold">
                       <Mark slug={course.slug} className="size-3.5 shrink-0" />
