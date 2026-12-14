@@ -29,6 +29,23 @@ export const COURSES: Course[] = [
     shotAlt: "A Lesson from How Matt Pocock's Skills Work: a Step guide beside an animated Stage",
   },
   {
+    slug: "how-git-works",
+    title: "How Git Works",
+    summary:
+      "Watch Git store your files as objects, move branches, merge, rebase, undo and rewrite history, in a real repository with real commit IDs.",
+    modules: [
+      "Foundations",
+      "Branches",
+      "Merging",
+      "Remotes",
+      "Undoing mistakes",
+      "Rewriting history",
+      "Inside .git",
+    ],
+    url: "https://how-git-works-eight.vercel.app",
+    shotAlt: "A Lesson from How Git Works: a Step guide, the commit graph on the Stage and the terminal below",
+  },
+  {
     slug: "how-containers-work",
     title: "How Containers Work",
     summary:
