@@ -42,7 +42,7 @@ export const COURSES: Course[] = [
       "Rewriting history",
       "Inside .git",
     ],
-    url: "https://how-git-works-eight.vercel.app",
+    url: "https://learn-how-git-works.vercel.app",
     shotAlt: "A Lesson from How Git Works: a Step guide, the commit graph on the Stage and the terminal below",
   },
   {
