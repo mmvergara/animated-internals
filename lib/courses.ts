@@ -12,6 +12,16 @@ export type Course = {
 /** Deployed courses, newest first. */
 export const COURSES: Course[] = [
   {
+    slug: "how-pstack-works",
+    title: "How pstack Works",
+    summary:
+      "Follow one request through pstack's agent skills: routing to a playbook, a Lead and its Delegates, worktrees, arena and swarm runs, repro-first fixes and proof before the PR.",
+    modules: ["The front door", "One Lead, many agents", "Prove it, then ship"],
+    url: "https://how-pstack-works.vercel.app",
+    shotAlt:
+      "A Lesson from How pstack Works: a Step guide, the control tower on the Stage and the skill text below",
+  },
+  {
     slug: "how-mattpocock-skills-work",
     title: "How Matt Pocock's Skills Work",
     summary:
@@ -26,7 +36,8 @@ export const COURSES: Course[] = [
       "Phase boundaries",
     ],
     url: "https://how-mattpocock-skills-work.vercel.app",
-    shotAlt: "A Lesson from How Matt Pocock's Skills Work: a Step guide beside an animated Stage",
+    shotAlt:
+      "A Lesson from How Matt Pocock's Skills Work: a Step guide beside an animated Stage",
   },
   {
     slug: "how-git-works",
@@ -43,7 +54,8 @@ export const COURSES: Course[] = [
       "Inside .git",
     ],
     url: "https://learn-how-git-works.vercel.app",
-    shotAlt: "A Lesson from How Git Works: a Step guide, the commit graph on the Stage and the terminal below",
+    shotAlt:
+      "A Lesson from How Git Works: a Step guide, the commit graph on the Stage and the terminal below",
   },
   {
     slug: "how-containers-work",
@@ -60,7 +72,8 @@ export const COURSES: Course[] = [
       "Kubernetes networking",
     ],
     url: "https://how-containers-work.vercel.app",
-    shotAlt: "A Lesson from How Containers Work: a Step guide, the Layer stack on the Stage and the Dockerfile below",
+    shotAlt:
+      "A Lesson from How Containers Work: a Step guide, the Layer stack on the Stage and the Dockerfile below",
   },
   {
     slug: "how-llms-work",
@@ -77,7 +90,8 @@ export const COURSES: Course[] = [
       "Generating fast",
     ],
     url: "https://learn-how-llms-work.vercel.app",
-    shotAlt: "A Lesson from How LLMs Work: a Step guide, two grids of attention scores and weights on the Stage, and the Python below",
+    shotAlt:
+      "A Lesson from How LLMs Work: a Step guide, two grids of attention scores and weights on the Stage, and the Python below",
   },
   {
     slug: "how-event-loop-works",
@@ -93,7 +107,8 @@ export const COURSES: Course[] = [
       "Off the main thread",
     ],
     url: "https://how-event-loop-works.vercel.app",
-    shotAlt: "A Lesson from How the Event Loop Works: the Stage with the Call stack, the Runtime, the Task and Microtask queues and the code below",
+    shotAlt:
+      "A Lesson from How the Event Loop Works: the Stage with the Call stack, the Runtime, the Task and Microtask queues and the code below",
   },
   {
     slug: "inside-ai-agents",
@@ -109,7 +124,8 @@ export const COURSES: Course[] = [
       "Multi-agent",
     ],
     url: "https://inside-ai-agents.vercel.app",
-    shotAlt: "A Lesson from Inside AI Agents: the animated Stage with the agent loop code beside it",
+    shotAlt:
+      "A Lesson from Inside AI Agents: the animated Stage with the agent loop code beside it",
   },
   {
     slug: "how-react-works",
@@ -127,11 +143,10 @@ export const COURSES: Course[] = [
       "Server",
     ],
     url: "https://learn-how-react-works.vercel.app",
-    shotAlt: "A Lesson from How React Works: a Step guide, the animated Stage and the code panel",
+    shotAlt:
+      "A Lesson from How React Works: a Step guide, the animated Stage and the code panel",
   },
 ]
 
 /** Courses in progress, shown as titles only until they deploy. */
-export const UPCOMING: string[] = [
-  "How Git Works",
-]
+export const UPCOMING: string[] = []

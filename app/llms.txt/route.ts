@@ -16,10 +16,9 @@ export function GET() {
     "",
     ...COURSES.map((c) => `- [${c.title}](${c.url}): ${c.summary}`),
     "",
-    "## Coming soon",
-    "",
-    ...UPCOMING.map((title) => `- ${title}`),
-    "",
+    ...(UPCOMING.length > 0
+      ? ["## Coming soon", "", ...UPCOMING.map((title) => `- ${title}`), ""]
+      : []),
   ].join("\n")
   return new Response(body, {
     headers: { "content-type": "text/plain; charset=utf-8" },
