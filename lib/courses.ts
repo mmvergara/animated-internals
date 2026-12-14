@@ -15,6 +15,7 @@ export type Course = {
 export const COURSES: Course[] = [
   {
     slug: "how-pstack-works",
+    stageVideo: true,
     title: "How pstack Works",
     summary:
       "Follow one request through pstack's agent skills: routing to a playbook, a Lead and its Delegates, worktrees, arena and swarm runs, repro-first fixes and proof before the PR.",
@@ -25,6 +26,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "how-mattpocock-skills-work",
+    stageVideo: true,
     title: "How Matt Pocock's Skills Work",
     summary:
       "Follow an idea through Matt Pocock's agent skills: grilling, a shared language, specs, tickets, test-driven implementation and code review.",
@@ -43,6 +45,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "how-git-works",
+    stageVideo: true,
     title: "How Git Works",
     summary:
       "Watch Git store your files as objects, move branches, merge, rebase, undo and rewrite history, in a real repository with real commit IDs.",
@@ -61,6 +64,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "how-containers-work",
+    stageVideo: true,
     title: "How Containers Work",
     summary:
       "Watch Images get built, Containers start and Pods find a Node: namespaces, cgroups, Layers, networking and Kubernetes scheduling.",
@@ -79,6 +83,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "how-llms-work",
+    stageVideo: true,
     title: "How LLMs Work",
     summary:
       "Follow your text through a large language model: Tokens, embeddings, attention, the transformer block, sampling and fast generation.",
