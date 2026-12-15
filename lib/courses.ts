@@ -15,6 +15,7 @@ export type Course = {
 export const COURSES: Course[] = [
   {
     slug: "how-superpowers-works",
+    stageVideo: true,
     title: "How Superpowers Works",
     summary:
       "See why your coding agent stops to ask first: Superpowers skills that fire on their own, design docs and plans, red-then-green tests, a fresh subagent per task and evidence before claims.",
