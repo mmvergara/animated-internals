@@ -14,6 +14,17 @@ export type Course = {
 /** Deployed courses, newest first. */
 export const COURSES: Course[] = [
   {
+    slug: "how-mongodb-works",
+    stageVideo: true,
+    title: "How MongoDB Works",
+    summary:
+      "Follow Documents into a Collection, see how an Index spares MongoDB a full scan, and watch an aggregation pipeline reshape them, with a mongosh session beside every Step.",
+    modules: ["Documents and collections", "Indexes", "Aggregation pipeline"],
+    url: "https://how-mongodb-works.vercel.app",
+    shotAlt:
+      "A Lesson from How MongoDB Works: a Step guide, an Index beside the stored Documents on the Stage and the mongosh session below",
+  },
+  {
     slug: "how-redis-works",
     stageVideo: true,
     title: "How Redis Works",
