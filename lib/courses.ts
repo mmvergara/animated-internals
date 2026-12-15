@@ -14,6 +14,20 @@ export type Course = {
 /** Deployed courses, newest first. */
 export const COURSES: Course[] = [
   {
+    slug: "how-superpowers-works",
+    title: "How Superpowers Works",
+    summary:
+      "See why your coding agent stops to ask first: Superpowers skills that fire on their own, design docs and plans, red-then-green tests, a fresh subagent per task and evidence before claims.",
+    modules: [
+      "Skills that fire themselves",
+      "From idea to plan",
+      "Build, prove, land",
+    ],
+    url: "https://how-superpowers-works.vercel.app",
+    shotAlt:
+      "A Lesson from How Superpowers Works: a Step guide, the canal locks on the Stage and the skill text below",
+  },
+  {
     slug: "how-pstack-works",
     stageVideo: true,
     title: "How pstack Works",
