@@ -14,6 +14,17 @@ export type Course = {
 /** Deployed courses, newest first. */
 export const COURSES: Course[] = [
   {
+    slug: "how-redis-works",
+    stageVideo: true,
+    title: "How Redis Works",
+    summary:
+      "Watch how Redis serves one Command at a time, packs its data types in memory, and expires or evicts Keys, with a redis-cli session beside every Step.",
+    modules: ["One server, one thread", "Data types", "Expiry and eviction"],
+    url: "https://how-redis-works.vercel.app",
+    shotAlt:
+      "A Lesson from How Redis Works: a Step guide, the expiry sweep on the Stage and the redis-cli session below",
+  },
+  {
     slug: "how-superpowers-works",
     stageVideo: true,
     title: "How Superpowers Works",

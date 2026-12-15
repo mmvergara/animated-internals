@@ -11,6 +11,7 @@ const TOPICS = ["AI", "Web", "Systems"] as const
 type Topic = (typeof TOPICS)[number]
 
 const TOPIC: Record<string, Topic> = {
+  "how-redis-works": "Systems",
   "how-superpowers-works": "AI",
   "how-mattpocock-skills-work": "AI",
   "how-llms-work": "AI",
