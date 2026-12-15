@@ -1,0 +1,70 @@
+import { Hero } from "@/components/home/hero"
+import { COURSES } from "@/lib/courses"
+
+import { KeepInFrame } from "@/components/home/keep-in-frame"
+import { Card, Lede } from "@/components/home/reel-card"
+import { Brand, Controls } from "@/components/home/brand"
+
+const COLS = 5
+const columns = Array.from({ length: COLS }, (_, c) => [
+  ...COURSES.slice(c),
+  ...COURSES.slice(0, c),
+])
+
+/** Five reels of Stages scroll up and down on a tilted wall behind the headline. */
+export function Reels() {
+  return (
+    <>
+      <section className="relative hidden h-dvh min-h-[680px] overflow-hidden border-b-2 border-primary lg:block">
+        <KeepInFrame className="absolute inset-0 [perspective:1600px]">
+          <div className="absolute top-[-30%] left-[36%] flex w-[1900px] [transform:rotateX(30deg)_rotateZ(-14deg)] gap-5 [transform-style:preserve-3d]">
+            {columns.map((col, c) => (
+              <div
+                key={c}
+                className="relative w-[340px] shrink-0 [transform-style:preserve-3d] hover:z-20"
+              >
+                <div
+                  className={`flex flex-col gap-4 [transform-style:preserve-3d] ${c % 2 ? "column-down" : "column-up"}`}
+                  style={{ animationDuration: `${50 + c * 6}s` }}
+                >
+                  {[false, true].map((copy) =>
+                    col.map((course) => (
+                      <Card
+                        key={`${course.slug}${copy}`}
+                        course={course}
+                        sizes="560px"
+                        hidden={copy || c > 0}
+                        className="relative hover:z-10 hover:[transform:translateZ(260px)_rotateZ(14deg)_rotateX(-30deg)_translate(var(--dx,0px),var(--dy,0px))_scale(1.35)] focus-visible:[transform:translateZ(260px)_rotateZ(14deg)_rotateX(-30deg)_translate(var(--dx,0px),var(--dy,0px))_scale(1.35)]"
+                      />
+                    ))
+                  )}
+                </div>
+              </div>
+            ))}
+          </div>
+        </KeepInFrame>
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-paper from-25% via-paper/40 via-40% to-transparent to-65%" />
+        <div aria-hidden="true" className="absolute inset-y-0 left-0 w-[45%]" />
+        <div className="pointer-events-none absolute inset-x-0 top-0 z-10 mx-auto flex max-w-6xl items-center justify-between px-5 py-5">
+          <Brand className="pointer-events-auto" />
+          <Controls className="pointer-events-auto rounded-full bg-paper/80 p-1 backdrop-blur" />
+        </div>
+        <div className="pointer-events-none relative mx-auto flex h-full max-w-6xl items-center px-5">
+          <div className="pointer-events-auto max-w-lg">
+            <h1 className="text-6xl display leading-[1.02]">
+              See how technology works inside.
+            </h1>
+            <Lede className="mt-6" />
+          </div>
+        </div>
+      </section>
+      <div className="mx-auto max-w-6xl px-5 py-6 lg:hidden">
+        <div className="mb-8 flex items-center justify-between">
+          <Brand />
+          <Controls />
+        </div>
+        <Hero courses={COURSES} />
+      </div>
+    </>
+  )
+}
