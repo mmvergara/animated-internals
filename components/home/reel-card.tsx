@@ -13,15 +13,17 @@ function Media({
   sizes,
   className,
   screen,
+  eager,
 }: {
   course: Course
   sizes: string
   className?: string
   screen?: "lesson" | "home"
+  eager?: boolean
 }) {
   return (
     <div className={cn("relative overflow-hidden bg-surface", className)}>
-      <Shot course={course} sizes={sizes} screen={screen} />
+      <Shot course={course} sizes={sizes} screen={screen} eager={eager} />
       {course.stageVideo && (
         <StageVideo key={course.slug} src={`${course.url}/screens/stage.mp4`} />
       )}
@@ -36,12 +38,14 @@ export function Card({
   className,
   mediaClassName,
   hidden,
+  eager,
 }: {
   course: Course
   sizes: string
   className?: string
   mediaClassName?: string
   hidden?: boolean
+  eager?: boolean
 }) {
   return (
     <a
@@ -58,6 +62,7 @@ export function Card({
       <Media
         course={course}
         sizes={sizes}
+        eager={eager}
         className={cn("aspect-[16/10] rounded-md", mediaClassName)}
       />
       <span className="flex items-center gap-1.5 px-1 pt-1.5 pb-0.5 text-[13px] font-bold">
