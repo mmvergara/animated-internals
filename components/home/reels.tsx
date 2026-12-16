@@ -6,9 +6,12 @@ import { Card, Lede } from "@/components/home/reel-card"
 import { Brand, Controls } from "@/components/home/brand"
 
 const COLS = 5
+const STEP = Math.floor(COURSES.length / COLS)
+const order = [...COURSES].sort(() => Math.random() - 0.5)
+/** Columns start spaced evenly through a shuffled order, so the first screen repeats no Course side by side. */
 const columns = Array.from({ length: COLS }, (_, c) => [
-  ...COURSES.slice(c),
-  ...COURSES.slice(0, c),
+  ...order.slice(c * STEP),
+  ...order.slice(0, c * STEP),
 ])
 
 /** Five reels of Stages scroll up and down on a tilted wall behind the headline. */
