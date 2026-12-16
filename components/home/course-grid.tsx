@@ -7,19 +7,20 @@ import { Mark, Shot } from "@/components/home/course-media"
 import { COURSES, type Course } from "@/lib/courses"
 import { cn } from "@/lib/utils"
 
-const TOPICS = ["AI", "Web", "Systems"] as const
+const TOPICS = ["AI", "Skills", "Web", "Systems"] as const
 type Topic = (typeof TOPICS)[number]
 
 const TOPIC: Record<string, Topic> = {
   "how-mongodb-works": "Systems",
   "how-redis-works": "Systems",
-  "how-superpowers-works": "AI",
-  "how-mattpocock-skills-work": "AI",
+  "how-nginx-works": "Systems",
+  "how-superpowers-works": "Skills",
+  "how-mattpocock-skills-work": "Skills",
   "how-llms-work": "AI",
   "inside-ai-agents": "AI",
   "how-react-works": "Web",
   "how-event-loop-works": "Web",
-  "how-pstack-works": "Systems",
+  "how-pstack-works": "Skills",
   "how-git-works": "Systems",
   "how-containers-work": "Systems",
 }

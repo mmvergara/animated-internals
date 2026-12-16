@@ -14,6 +14,17 @@ export type Course = {
 /** Deployed courses, newest first. */
 export const COURSES: Course[] = [
   {
+    slug: "how-nginx-works",
+    stageVideo: true,
+    title: "How Nginx Works",
+    summary:
+      "Follow a request through a telephone exchange: how nginx answers many connections with one Worker, picks the Server block and Location, proxies to App servers and balances load, with the configuration beside every Step.",
+    modules: ["Answering a request", "Reverse proxy", "Load balancing"],
+    url: "https://how-nginx-works.vercel.app",
+    shotAlt:
+      "A Lesson from How Nginx Works: a Step guide, a request travelling through the exchange to App servers on the Stage and the nginx configuration below",
+  },
+  {
     slug: "how-mongodb-works",
     stageVideo: true,
     title: "How MongoDB Works",
