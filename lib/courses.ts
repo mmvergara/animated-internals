@@ -14,6 +14,32 @@ export type Course = {
 /** Deployed courses, newest first. */
 export const COURSES: Course[] = [
   {
+    slug: "how-kafka-works",
+    stageVideo: true,
+    title: "How Kafka Works",
+    summary:
+      "Watch Gregor stamp every Record with an Offset and file it in the log: Partitions, Consumer groups, rebalancing and replication, with the real output of a Kafka broker beside every Step.",
+    modules: ["The log", "Consumer groups", "Replication"],
+    url: "https://how-kafka-works.vercel.app",
+    shotAlt:
+      "A Lesson from How Kafka Works: a Step guide, Records in a Partition log on the Stage and the Kafka command output below",
+  },
+  {
+    slug: "how-sqlite-works",
+    stageVideo: true,
+    title: "How SQLite Works",
+    summary:
+      "Watch a query travel from your app to one file of Pages: B-trees, indexes, bytecode and the journal, with short SQL beside every Step.",
+    modules: [
+      "From SQL to the file",
+      "Tables and indexes are B-trees",
+      "Transactions and the journal",
+    ],
+    url: "https://how-sqlite-works.vercel.app",
+    shotAlt:
+      "A Lesson from How SQLite Works: a Step guide, a B-tree of Pages on the Stage and the SQL below",
+  },
+  {
     slug: "how-nginx-works",
     stageVideo: true,
     title: "How Nginx Works",
