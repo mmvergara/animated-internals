@@ -172,7 +172,7 @@ export const COURSES: Course[] = [
     ],
     url: "https://learn-how-llms-work.vercel.app",
     shotAlt:
-      "A Lesson from How LLMs Work: a Step guide, two grids of attention scores and weights on the Stage, and the Python below",
+      "A Lesson from How LLMs Work: a Step guide, trays of attention scores and weights either side of a softmax machine on the Stage, and the Python below",
   },
   {
     slug: "how-event-loop-works",
