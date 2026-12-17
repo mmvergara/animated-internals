@@ -32,6 +32,11 @@ export function StageVideo({ src }: { src: string }) {
       playsInline
       preload="none"
       aria-hidden="true"
+      onLoadedMetadata={(e) => {
+        // Copies of the same clip would otherwise play in lockstep.
+        const v = e.currentTarget
+        if (Number.isFinite(v.duration)) v.currentTime = Math.random() * v.duration
+      }}
       onPlaying={() => setPlaying(true)}
       className={`absolute inset-0 size-full object-cover ${playing ? "opacity-100" : "opacity-0"}`}
     />
