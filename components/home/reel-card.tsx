@@ -14,18 +14,28 @@ function Media({
   className,
   screen,
   eager,
+  take,
+  playMargin,
 }: {
   course: Course
   sizes: string
   className?: string
   screen?: "lesson" | "home"
   eager?: boolean
+  playMargin?: string
+  /** Tiles with different takes play the clip from different moments. */
+  take?: number
 }) {
   return (
     <div className={cn("relative overflow-hidden bg-surface", className)}>
       <Shot course={course} sizes={sizes} screen={screen} eager={eager} />
       {course.stageVideo && (
-        <StageVideo key={course.slug} src={`${course.url}/screens/stage.mp4`} />
+        <StageVideo
+          key={course.slug}
+          slug={course.slug}
+          take={take}
+          playMargin={playMargin}
+        />
       )}
     </div>
   )
@@ -39,6 +49,8 @@ export function Card({
   mediaClassName,
   hidden,
   eager,
+  take,
+  playMargin,
 }: {
   course: Course
   sizes: string
@@ -46,6 +58,10 @@ export function Card({
   mediaClassName?: string
   hidden?: boolean
   eager?: boolean
+  /** Insets the viewport area in which the clip plays, as an IntersectionObserver `rootMargin`. */
+  playMargin?: string
+  /** Tiles with different takes play the clip from different moments. */
+  take?: number
 }) {
   return (
     <a
@@ -63,6 +79,8 @@ export function Card({
         course={course}
         sizes={sizes}
         eager={eager}
+        take={take}
+        playMargin={playMargin}
         className={cn("aspect-[16/10] rounded-md", mediaClassName)}
       />
       <span className="flex items-center gap-1.5 px-1 pt-1.5 pb-0.5 text-[13px] font-bold">

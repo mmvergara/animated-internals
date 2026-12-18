@@ -59,7 +59,7 @@ export function Hero({ courses }: { courses: Course[] }) {
                   >
                     <div className="relative aspect-[16/10] overflow-hidden rounded-lg border border-edge-strong bg-surface">
                       <Shot course={course} sizes="(min-width: 1024px) 300px, 45vw" />
-                      {course.stageVideo && <StageVideo src={`${course.url}/screens/stage.mp4`} />}
+                      {course.stageVideo && <StageVideo slug={course.slug} />}
                     </div>
                     <span className="mt-1.5 flex items-center gap-1.5 text-[11px] font-bold">
                       <Mark slug={course.slug} className="size-3.5 shrink-0" />

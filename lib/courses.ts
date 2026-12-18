@@ -7,7 +7,7 @@ export type Course = {
   url: string
   /** Alt text for the Lesson screenshot the Course's own site serves at `/screens/lesson-{light,dark}.png`. */
   shotAlt: string
-  /** The Course's site serves a looping clip of its Stage at `/screens/stage.mp4`. */
+  /** The Course's site serves a looping clip of its Stage at `/screens/stage.mp4`; `scripts/make-clips.mjs` makes the small copy the home page plays. */
   stageVideo?: true
 }
 
