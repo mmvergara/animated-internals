@@ -49,6 +49,15 @@ The hero columns, image domains and `/api/courses` all follow from `COURSES`.
 
 ## Courses
 
+- [How Music Recognition Works](https://how-music-recognition-works.vercel.app): STFT spectrograms, constellation peaks, combinatorial hash pairs, and time-offset histograms matching songs in milliseconds.
+- [How Grok Bots Work](https://how-grok-bots-work.vercel.app): persistent cloud VMs, MCP tool servers, isolated OAuth credentials, and multi-bot squad coordination.
+- [How FFmpeg Video Compression Works](https://how-ffmpeg-video-compression-works.vercel.app): YUV 4:2:0, macroblocks, DCT quantization, motion vectors, I/P/B GOPs, CRF rate control, and the FFmpeg filtergraph.
+- [How JavaScript Closures Work](https://how-javascript-closures-work.vercel.app): lexical environment records, heap-allocated closures, loop captures, stale references, TDZ, and memory retention.
+- [How Speech-to-Text Works](https://how-speech-to-text-works.vercel.app): PCM sampling, Hann framing, log-Mel spectrograms, Conformer self-attention, CTC blank alignment, and beam decoding.
+- [How VPN Tunnels Work](https://how-vpn-tunnels-work.vercel.app): WireGuard UDP encapsulation, Cryptokey Routing (`AllowedIPs`), 1-RTT Noise handshakes, and seamless roaming across NAT.
+- [How MCP Works](https://how-mcp-works.vercel.app): Hosts, Clients, and Servers negotiating JSON-RPC 2.0 handshakes, tools, resources, prompts, and stdio/HTTP transports.
+- [How GraphQL Works](https://how-graphql-works.vercel.app): query parsing, static schema validation, resolver trees, Non-Null error bubbling, and DataLoader microtask batching.
+- [How Netflix Works](https://how-netflix-works.vercel.app): Cosmos per-shot VMAF convex-hull encoding, three-tier recommendations, and Open Connect ISP edge appliances.
 - [How Browser Rendering Works](https://how-browser-rendering-works.vercel.app): Blink's Main Thread, LayoutNG, Paint, the Compositor Thread and Viz 256×256 GPU tiles within the 16.67 ms VSync budget.
 - [How GitHub Actions Works](https://how-github-actions-works.vercel.app): workflow triggers, job DAG fan-out across ephemeral runners, expression interpolation, caches, artifacts and OIDC security boundaries.
 - [How Stripe Works](https://how-stripe-works.vercel.app): double-entry fund flows, clearing vessels, Data Quality scores and immutable two-phase ledger repairs.
