@@ -14,6 +14,156 @@ export type Course = {
 /** Deployed courses, newest first. */
 export const COURSES: Course[] = [
   {
+    slug: "how-music-recognition-works",
+    stageVideo: true,
+    title: "How Music Recognition Works",
+    summary:
+      "Watch microphone audio turn into spectrograms, constellation peaks, combinatorial hash pairs, and time-offset histograms that match songs in milliseconds — with code beside every Step.",
+    modules: [
+      "From Sound Wave to Constellation",
+      "Inverted Index & Time-Coherent Matching",
+      "Always-On On-Device Recognition",
+    ],
+    url: "https://how-music-recognition-works.vercel.app",
+    shotAlt:
+      "A Lesson from How Music Recognition Works: a Step guide, STFT spectrogram and constellation peaks on the Stage and the Python code below",
+  },
+  {
+    slug: "how-grok-bots-work",
+    stageVideo: true,
+    title: "How Grok Bots Work",
+    summary:
+      "Watch Grok Bots run multi-step workflows on persistent cloud computers, connect tools over MCP, isolate OAuth credentials, and coordinate in multi-bot squads — with code beside every Step.",
+    modules: [
+      "The Persistent Cloud Computer",
+      "Tools, MCP, and Credential Boundaries",
+      "Multi-Bot Squads and Human Handoffs",
+    ],
+    url: "https://how-grok-bots-work.vercel.app",
+    shotAlt:
+      "A Lesson from How Grok Bots Work: a Step guide, the persistent cloud VM and tool execution loop on the Stage and the code below",
+  },
+  {
+    slug: "how-ffmpeg-video-compression-works",
+    stageVideo: true,
+    title: "How FFmpeg Video Compression Works",
+    summary:
+      "Watch FFmpeg and H.264 shrink raw YUV pixels into bitstreams through macroblocks, DCT quantization, motion vectors, I/P/B GOPs, and CRF rate control — with commands and code beside every Step.",
+    modules: [
+      "Spatial Compression: Pixels to Quantized Blocks",
+      "Temporal Compression: Motion & GOPs",
+      "Rate Control, Presets & the FFmpeg Pipeline",
+    ],
+    url: "https://how-ffmpeg-video-compression-works.vercel.app",
+    shotAlt:
+      "A Lesson from How FFmpeg Video Compression Works: a Step guide, the FFmpeg filtergraph and transcode loop on the Stage and the command below",
+  },
+  {
+    slug: "how-javascript-closures-work",
+    stageVideo: true,
+    title: "How JavaScript Closures Work",
+    summary:
+      "Watch JavaScript closures capture lexical environment bindings, outlive call frames on the heap, and behave in loops, stale references, TDZ, and memory retention — with JS beside every Step.",
+    modules: [
+      "Lexical Scope & Environments",
+      "Loops, Mutations & Traps",
+      "Patterns & Memory in Practice",
+    ],
+    url: "https://how-javascript-closures-work.vercel.app",
+    shotAlt:
+      "A Lesson from How JavaScript Closures Work: a Step guide, lexical environment records and heap closures on the Stage and the JavaScript below",
+  },
+  {
+    slug: "how-speech-to-text-works",
+    stageVideo: true,
+    title: "How Speech-to-Text Works",
+    summary:
+      "Watch speech-to-text turn raw sound waves into transcripts through framing, log-Mel spectrograms, Conformer self-attention, CTC blank alignment, and beam decoding — with Python beside every Step.",
+    modules: [
+      "From Sound Waves to Spectrograms",
+      "Acoustic Models & Alignment",
+      "Decoding Speech into Text",
+    ],
+    url: "https://how-speech-to-text-works.vercel.app",
+    shotAlt:
+      "A Lesson from How Speech-to-Text Works: a Step guide, Conformer encoder blocks and acoustic attention on the Stage and the Python below",
+  },
+  {
+    slug: "how-vpn-tunnels-work",
+    stageVideo: true,
+    title: "How VPN Tunnels Work",
+    summary:
+      "Watch WireGuard encapsulate IP packets in UDP, route by public key via Cryptokey Routing, complete 1-RTT Noise handshakes, and roam seamlessly across NAT — with configs and code beside every Step.",
+    modules: [
+      "Tunnel & Routing",
+      "Handshake & Encryption",
+      "Sessions, Roaming & NAT",
+    ],
+    url: "https://how-vpn-tunnels-work.vercel.app",
+    shotAlt:
+      "A Lesson from How VPN Tunnels Work: a Step guide, Cryptokey Routing and AllowedIPs packet matching on the Stage and the config below",
+  },
+  {
+    slug: "how-mcp-works",
+    stageVideo: true,
+    title: "How MCP Works",
+    summary:
+      "Watch the Model Context Protocol on the wire: Hosts, Clients, and Servers negotiating JSON-RPC 2.0 handshakes, tools, resources, prompts, and stdio/HTTP transports — with payloads beside every Step.",
+    modules: [
+      "Architecture & Handshake",
+      "Server Primitives",
+      "Transports & Control Flow",
+    ],
+    url: "https://how-mcp-works.vercel.app",
+    shotAlt:
+      "A Lesson from How MCP Works: a Step guide, Host, Client, and Server JSON-RPC message flows on the Stage and the protocol payload below",
+  },
+  {
+    slug: "how-graphql-works",
+    stageVideo: true,
+    title: "How GraphQL Works",
+    summary:
+      "Watch GraphQL parse queries, validate against schemas, walk resolver trees, bubble Non-Null errors, and batch N+1 database lookups in one microtask tick with DataLoader — with code beside every Step.",
+    modules: [
+      "The Request Pipeline",
+      "Execution & Resolution",
+      "Performance & Batching",
+    ],
+    url: "https://how-graphql-works.vercel.app",
+    shotAlt:
+      "A Lesson from How GraphQL Works: a Step guide, DataLoader microtask batching across resolvers on the Stage and the GraphQL query below",
+  },
+  {
+    slug: "how-netflix-works",
+    stageVideo: true,
+    title: "How Netflix Works",
+    summary:
+      "Watch studio video split into per-shot VMAF convex-hull encodes on Cosmos, recommendations balance offline, nearline, and online tiers, and Open Connect appliances stream bytes from inside your ISP — with TypeScript beside every Step.",
+    modules: [
+      "Video Processing Pipeline",
+      "Personalization & Recommendation",
+      "Open Connect CDN & Playback",
+    ],
+    url: "https://how-netflix-works.vercel.app",
+    shotAlt:
+      "A Lesson from How Netflix Works: a Step guide, per-shot encoding pods and VQS VMAF scoring on the Stage and the TypeScript optimizer below",
+  },
+  {
+    slug: "how-browser-rendering-works",
+    stageVideo: true,
+    title: "How Browser Rendering Works",
+    summary:
+      "Watch bytes travel through Blink's Main Thread, LayoutNG, Paint, the Compositor Thread (cc), and Viz 256×256 GPU tiles to meet the 16.67 ms VSync budget — with HTML, CSS, and JS beside every Step.",
+    modules: [
+      "Parsing, Style & Layout",
+      "Paint, Layers & Commit",
+      "Tiling, Raster & the Frame Budget",
+    ],
+    url: "https://how-browser-rendering-works.vercel.app",
+    shotAlt:
+      "A Lesson from How Browser Rendering Works: a Step guide, the 256×256 Tile Queue and Skia GPU Rasterizer on the Stage and the CSS below",
+  },
+  {
     slug: "how-github-actions-works",
     stageVideo: true,
     title: "How GitHub Actions Works",

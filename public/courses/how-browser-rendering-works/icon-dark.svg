@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <title>How Browser Rendering Works (Dark)</title>
+  <rect width="256" height="256" rx="56" fill="#1e1f20"/>
+  <polygon points="128,44 200.75,86 128,128 55.25,86" fill="#d3e3fd"/>
+  <polygon points="55.25,86 128,128 128,212 55.25,170" fill="#a8c7fa"/>
+  <polygon points="200.75,86 128,128 128,212 200.75,170" fill="#0b57d0"/>
+  <polygon points="128,67 160.91,86 128,105 95.09,86" fill="#ffffff"/>
+</svg>
