@@ -14,6 +14,21 @@ export type Course = {
 /** Deployed courses, newest first. */
 export const COURSES: Course[] = [
   {
+    slug: "how-stripe-works",
+    stageVideo: true,
+    title: "How Stripe Works",
+    summary:
+      "Watch double-entry fund flows drain clearing vessels, power Data Quality scores, and drive immutable two-phase repairs — with runnable TypeScript beside every Step.",
+    modules: [
+      "Ledger & Double-Entry Fund Flows",
+      "The Data Quality Platform",
+      "Investigation, Attribution & Immutable Repair",
+    ],
+    url: "https://how-stripe-works.vercel.app",
+    shotAlt:
+      "A Lesson from How Stripe Works: a Step guide, double-entry clearing vessels and settlement rails on the Stage and the TypeScript simulation below",
+  },
+  {
     slug: "how-gitlab-works",
     stageVideo: true,
     title: "How GitLab Works",
