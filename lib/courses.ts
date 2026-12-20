@@ -14,6 +14,21 @@ export type Course = {
 /** Deployed courses, newest first. */
 export const COURSES: Course[] = [
   {
+    slug: "how-gitlab-works",
+    stageVideo: true,
+    title: "How GitLab Works",
+    summary:
+      "Watch Workhorse bypass Puma, trace Git pushes through Gitaly and Praefect, and see Runners pull CI/CD jobs, with real protocol traces beside every Step.",
+    modules: [
+      "Handling requests",
+      "Storing and serving Git",
+      "Running CI/CD pipelines",
+    ],
+    url: "https://how-gitlab-works.vercel.app",
+    shotAlt:
+      "A Lesson from How GitLab Works: a Step guide, NGINX, Workhorse and Puma on the Stage and the protocol trace below",
+  },
+  {
     slug: "how-cloudflare-works",
     stageVideo: true,
     title: "How Cloudflare Works",
