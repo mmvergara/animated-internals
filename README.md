@@ -24,6 +24,9 @@ This repo is the home page that lists every course and links to its live site. E
 
 ## Courses
 
+- [How Cloudflare Works](https://how-cloudflare-works.vercel.app): BGP Anycast, Unimog L4 load balancing, eBPF/XDP DDoS absorption, Pingora, tiered cache and Workers.
+- [How Discord Works](https://how-discord-works.vercel.app): Snowflake IDs, ScyllaDB, Rust request coalescing, Elasticsearch cells and dimensional sharding.
+- [How RabbitMQ Works](https://how-rabbitmq-works.vercel.app): producers, exchanges, bindings, queues, competing consumers, acks, prefetch and quorum queues.
 - [How Kafka Works](https://how-kafka-works.vercel.app): Records, Partitions, Consumer groups and replication in a real Kafka broker.
 - [How SQLite Works](https://how-sqlite-works.vercel.app): a query through bytecode, B-trees and the journal in one file.
 - [How Git Works](https://learn-how-git-works.vercel.app): objects, commits, branches, merges and rebases in a real repository.

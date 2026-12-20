@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="24 24 208 208">
+  <defs>
+    <mask id="online-d-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256">
+      <rect width="256" height="256" fill="#ffffff"/>
+      <circle cx="196" cy="196" r="36" fill="#000000"/>
+    </mask>
+  </defs>
+  <path fill-rule="evenodd" mask="url(#online-d-cut)" d="M46 36H132A92 92 0 0 1 132 220H46ZM92 80V176H132A48 48 0 0 0 132 80Z" fill="#7983f5" stroke="#7983f5" stroke-width="8" stroke-linejoin="round"/>
+  <circle cx="196" cy="196" r="24" fill="#3ba55c"/>
+</svg>

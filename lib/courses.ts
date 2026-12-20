@@ -14,6 +14,51 @@ export type Course = {
 /** Deployed courses, newest first. */
 export const COURSES: Course[] = [
   {
+    slug: "how-cloudflare-works",
+    stageVideo: true,
+    title: "How Cloudflare Works",
+    summary:
+      "Follow a request across Cloudflare's global edge: BGP Anycast, Unimog L4 load balancing, eBPF/XDP DDoS absorption, Pingora, tiered caching, V8 isolates and Durable Objects.",
+    modules: [
+      "The Global Edge Network",
+      "The Rust Proxy Chain",
+      "Serverless Edge & Cloudflare on Cloudflare",
+    ],
+    url: "https://how-cloudflare-works.vercel.app",
+    shotAlt:
+      "A Lesson from How Cloudflare Works: a Step guide, edge servers and TCP flows on the Stage and the code below",
+  },
+  {
+    slug: "how-discord-works",
+    stageVideo: true,
+    title: "How Discord Works",
+    summary:
+      "Watch how Discord stores and indexes trillions of messages: Snowflake IDs, 10-day buckets, ScyllaDB, Rust request coalescing, Elasticsearch cells and dimensional sharding.",
+    modules: [
+      "Storing Trillions of Messages",
+      "Rust Data Services & Request Coalescing",
+      "Indexing Trillions of Messages",
+    ],
+    url: "https://how-discord-works.vercel.app",
+    shotAlt:
+      "A Lesson from How Discord Works: a Step guide, Rust request coalescing and ScyllaDB on the Stage and the code below",
+  },
+  {
+    slug: "how-rabbitmq-works",
+    stageVideo: true,
+    title: "How RabbitMQ Works",
+    summary:
+      "Follow messages from producers through exchanges and bindings into queues: direct, fanout and topic routing, competing consumers, acks, prefetch, dead-letter exchanges and quorum queues.",
+    modules: [
+      "Routing & Exchanges",
+      "Queues & Consumers",
+      "Durability & Channels",
+    ],
+    url: "https://how-rabbitmq-works.vercel.app",
+    shotAlt:
+      "A Lesson from How RabbitMQ Works: a Step guide, exchanges routing messages into queues on the Stage and the code below",
+  },
+  {
     slug: "how-kafka-works",
     stageVideo: true,
     title: "How Kafka Works",

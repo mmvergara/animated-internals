@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <title>How RabbitMQ Works</title>
+  <rect width="256" height="256" rx="56" fill="#122d54"/>
+  <path
+    d="M66 34H72A18 18 0 0 1 90 52V116H112V52A18 18 0 0 1 130 34H136A18 18 0 0 1 154 52V116H182A26 26 0 0 1 208 142V192A26 26 0 0 1 182 218H74A26 26 0 0 1 48 192V52A18 18 0 0 1 66 34Z"
+    fill="#ffffff"
+  />
+  <rect x="148" y="148" width="34" height="34" rx="10" fill="#f06f25"/>
+</svg>
