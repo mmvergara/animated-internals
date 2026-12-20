@@ -14,6 +14,21 @@ export type Course = {
 /** Deployed courses, newest first. */
 export const COURSES: Course[] = [
   {
+    slug: "how-github-actions-works",
+    stageVideo: true,
+    title: "How GitHub Actions Works",
+    summary:
+      "Watch events trigger workflows, jobs fan out across ephemeral runners, expressions interpolate before the shell starts, and token and OIDC boundaries hold — with real workflow YAML beside every Step.",
+    modules: [
+      "Events, Workflows & the Job Graph",
+      "Expressions, Contexts & Execution Control",
+      "Artifacts, Caches & Security Boundaries",
+    ],
+    url: "https://how-github-actions-works.vercel.app",
+    shotAlt:
+      "A Lesson from How GitHub Actions Works: a Step guide, ephemeral runner VMs and DAG edges on the Stage and the workflow YAML below",
+  },
+  {
     slug: "how-stripe-works",
     stageVideo: true,
     title: "How Stripe Works",
