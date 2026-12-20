@@ -26,9 +26,12 @@ export function Mark({ slug, className }: { slug: string; className: string }) {
 
 type Screen = "lesson" | "home"
 
+const HOME_SCREEN_VERSION = "2"
+
 /** Served by each Course's own site at `/screens/{lesson,home}-{light,dark}.png`; the image optimizer caches the resized copies. */
 function shotUrl(course: Course, screen: Screen, theme: "light" | "dark") {
-  return `${course.url}/screens/${screen}-${theme}.png`
+  const base = `${course.url}/screens/${screen}-${theme}.png`
+  return screen === "home" ? `${base}?v=${HOME_SCREEN_VERSION}` : base
 }
 
 export function Shot({
