@@ -49,6 +49,21 @@ The hero columns, image domains and `/api/courses` all follow from `COURSES`.
 
 ## Courses
 
+- [How OpenAPI Works](https://how-openapi-works.vercel.app): OpenAPI 3.1 paths, parameter serialization, `$ref` pointers, JSON Schema 2020-12 composition, and Swagger UI / SDK generation.
+- [How Firebase Works](https://how-firebase-works.vercel.app): Cloud Firestore indexes, offline sync, Auth ID tokens, Security Rules, transactions, and Cloud Functions.
+- [How EffectJS Works](https://how-effectjs-works.vercel.app): lazy `Effect<A, E, R>` blueprints, typed error channels, Layer graphs, Scopes, and structured Fiber concurrency.
+- [How Tailscale Works](https://how-tailscale-works.vercel.app): control-plane NetMaps, Quad100 MagicDNS, STUN/DISCO/DERP NAT traversal, Birthday Paradox probing, and ACL Packet Filters.
+- [How Terraform Works](https://how-terraform-works.vercel.app): HCL dependency DAGs, gRPC provider plugins, three-way state diffs, and remote backend locking.
+- [How Cloudflare Pages Works](https://how-cloudflare-pages-works.vercel.app): immutable Git-to-edge builds, `_redirects` and `_headers` evaluation, and Pages Functions middleware.
+- [How Sentry Works](https://how-sentry-works.vercel.app): SDK capture, Envelopes, Relay PII scrubbing, source map symbolication, issue grouping, and distributed tracing.
+- [How Rust Ownership Works](https://how-rust-ownership-works.vercel.app): stack frames, heap buffers, moves, shared and mutable borrows, and compile-time lifetimes.
+- [How gRPC Works](https://how-grpc-works.vercel.app): Protobuf wire bytes, HTTP/2 stream multiplexing, streaming RPC modes, deadlines, retries, and L7 load balancing.
+- [How Go Concurrency Works](https://how-go-concurrency-works.vercel.app): goroutines, the G-M-P scheduler, channel ring buffers, work stealing, and `select` coordination.
+- [How Vue.js Works](https://how-vuejs-works.vercel.app): Proxy dependency tracking, PatchFlags and Block Trees, keyed list diffing, and microtask flushing.
+- [How Zod Validation Works](https://how-zod-validation-works.vercel.app): Zod v4 schemas, type gates, constraint checks, unknown key policies, coercion, and transforms.
+- [How AI Models Are Trained](https://how-ai-models-are-trained.vercel.app): forward passes, backpropagation, AdamW, mixed-precision memory, LoRA, and DPO in PyTorch.
+- [How a JIT Compiler Works](https://how-jit-compiler-works.vercel.app): bytecode interpreters, tiered compilation, hidden classes, inline caches, and speculative deoptimisation.
+- [How Svelte Works](https://how-svelte-works.vercel.app): Svelte 5 compilation, template DOM cloning, runes signal graphs, and fine-grained DOM updates.
 - [How Music Recognition Works](https://how-music-recognition-works.vercel.app): STFT spectrograms, constellation peaks, combinatorial hash pairs, and time-offset histograms matching songs in milliseconds.
 - [How Grok Bots Work](https://how-grok-bots-work.vercel.app): persistent cloud VMs, MCP tool servers, isolated OAuth credentials, and multi-bot squad coordination.
 - [How FFmpeg Video Compression Works](https://how-ffmpeg-video-compression-works.vercel.app): YUV 4:2:0, macroblocks, DCT quantization, motion vectors, I/P/B GOPs, CRF rate control, and the FFmpeg filtergraph.

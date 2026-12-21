@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <style>svg{--k:#213547;--c:#42b883}</style>
+  <polygon points="34,46 128,210 128,124 82,46" fill="var(--c)"/>
+  <polygon points="222,46 128,210 128,124 174,46" fill="var(--k)"/>
+</svg>

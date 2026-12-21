@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <style>svg{--k:#262626;--c:#ff5e1f}</style>
+  <path d="M62 128 H194 A34 34 0 0 0 190 62 A50 50 0 0 0 94 52 A38 38 0 0 0 62 128 Z" fill="var(--c)"/>
+  <path d="M66 146H190A14 14 0 0 1 204 160V198A14 14 0 0 1 190 212H66A14 14 0 0 1 52 198V160A14 14 0 0 1 66 146ZM85 168H131A9 9 0 0 1 140 177V177A9 9 0 0 1 131 186H85A9 9 0 0 1 76 177V177A9 9 0 0 1 85 168Z" fill="var(--k)" fill-rule="evenodd"/>
+</svg>

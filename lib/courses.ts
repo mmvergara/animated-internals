@@ -14,6 +14,231 @@ export type Course = {
 /** Deployed courses, newest first. */
 export const COURSES: Course[] = [
   {
+    slug: "how-openapi-works",
+    stageVideo: true,
+    title: "How OpenAPI Works",
+    summary:
+      "Watch OpenAPI 3.1 JSON documents resolve paths, serialize parameters, dereference $ref pointers, validate JSON Schema 2020-12 payloads, and drive Swagger UI and typed SDKs — with code beside every Step.",
+    modules: [
+      "The OpenAPI Document",
+      "Schemas, References & Composition",
+      "Security, Tooling & Code Generation",
+    ],
+    url: "https://how-openapi-works.vercel.app",
+    shotAlt:
+      "A Lesson from How OpenAPI Works: a Step guide, OpenAPI schema composition and discriminator routing on the Stage, and the OpenAPI YAML beside it",
+  },
+  {
+    slug: "how-firebase-works",
+    stageVideo: true,
+    title: "How Firebase Works",
+    summary:
+      "Watch Cloud Firestore, composite indexes, offline sync, Auth ID tokens, Security Rules, transactions, and Cloud Functions work step by step — with code beside every Step.",
+    modules: [
+      "Cloud Firestore & Indexed Queries",
+      "Firebase Auth & Security Rules",
+      "Atomic Operations & Event-Driven Functions",
+    ],
+    url: "https://how-firebase-works.vercel.app",
+    shotAlt:
+      "A Lesson from How Firebase Works: a Step guide, Firestore transactions and batched writes on the Stage, and the TypeScript SDK code beside it",
+  },
+  {
+    slug: "how-effectjs-works",
+    stageVideo: true,
+    title: "How EffectJS Works",
+    summary:
+      "Watch lazy Effect<A, E, R> blueprints, typed error channels, Layer graphs, Scopes, and structured Fiber concurrency run step by step — with code beside every Step.",
+    modules: [
+      "Effects, Generators & Fibers",
+      "Requirements, Context & Layers",
+      "Structured Concurrency & Interruption",
+    ],
+    url: "https://how-effectjs-works.vercel.app",
+    shotAlt:
+      "A Lesson from How EffectJS Works: a Step guide, racing Fibers and fail-fast interruption on the Stage, and the TypeScript code beside it",
+  },
+  {
+    slug: "how-tailscale-works",
+    stageVideo: true,
+    title: "How Tailscale Works",
+    summary:
+      "Watch control-plane NetMaps, Quad100 MagicDNS, STUN/DISCO/DERP NAT traversal, Birthday Paradox probing, and distributed ACL Packet Filters run step by step — with config and code beside every Step.",
+    modules: [
+      "Control Plane, Keys & the Mesh",
+      "NAT Traversal, DISCO & DERP",
+      "Distributed Policy & Edge Routing",
+    ],
+    url: "https://how-tailscale-works.vercel.app",
+    shotAlt:
+      "A Lesson from How Tailscale Works: a Step guide, DERP relays and NAT hole-punching on the Stage, and the code beside it",
+  },
+  {
+    slug: "how-terraform-works",
+    stageVideo: true,
+    title: "How Terraform Works",
+    summary:
+      "Watch Terraform turn HCL blocks into a dependency DAG, drive provider plugins over gRPC, compute three-way state diffs, and lock remote backends — with HCL beside every Step.",
+    modules: [
+      "Configuration, Providers & the Resource Graph",
+      "State, Refresh & the Plan/Apply Engine",
+      "Remote State, Locking & Safe Refactoring",
+    ],
+    url: "https://how-terraform-works.vercel.app",
+    shotAlt:
+      "A Lesson from How Terraform Works: a Step guide, HCL resource nodes and dependency graph on the Stage, and the HCL code beside it",
+  },
+  {
+    slug: "how-cloudflare-pages-works",
+    stageVideo: true,
+    title: "How Cloudflare Pages Works",
+    summary:
+      "Watch Git pushes compile into immutable deployments, see _redirects and _headers evaluate in order, and trace Pages Functions and middleware at the edge — with code beside every Step.",
+    modules: [
+      "Git Builds & Immutable Deployments",
+      "Static Serving, Routing & Edge Rules",
+      "Pages Functions & Edge Execution",
+    ],
+    url: "https://how-cloudflare-pages-works.vercel.app",
+    shotAlt:
+      "A Lesson from How Cloudflare Pages Works: a Step guide, Git-to-edge build pipeline on the Stage, and the config beside it",
+  },
+  {
+    slug: "how-sentry-works",
+    stageVideo: true,
+    title: "How Sentry Works",
+    summary:
+      "Watch how Sentry captures errors, packs Envelopes, scrubs PII in Relay, symbolicates source maps, groups issues, and traces distributed performance — with code beside every Step.",
+    modules: [
+      "Capturing & Shipping Errors",
+      "Issue Grouping & Alerting",
+      "Distributed Tracing & Performance",
+    ],
+    url: "https://how-sentry-works.vercel.app",
+    shotAlt:
+      "A Lesson from How Sentry Works: a Step guide, Envelopes and Relay ingestion on the Stage, and the code beside it",
+  },
+  {
+    slug: "how-rust-ownership-works",
+    stageVideo: true,
+    title: "How Rust Ownership Works",
+    summary:
+      "Watch stack frames, heap buffers, moves, shared and mutable borrows, and compile-time lifetimes guarantee memory safety in Rust — with Rust code beside every Step.",
+    modules: [
+      "Ownership",
+      "Borrowing & References",
+      "Lifetimes",
+    ],
+    url: "https://how-rust-ownership-works.vercel.app",
+    shotAlt:
+      "A Lesson from How Rust Ownership Works: a Step guide, stack frames, heap buffers and shared references on the Stage, and the Rust code beside it",
+  },
+  {
+    slug: "how-grpc-works",
+    stageVideo: true,
+    title: "How gRPC Works",
+    summary:
+      "Watch Protobuf wire bytes, HTTP/2 stream multiplexing, streaming modes, deadlines, retries, and L7 load balancing run step by step — with .proto and code beside every Step.",
+    modules: [
+      "Contracts & Protobuf Wire Format",
+      "HTTP/2 Framing & RPC Patterns",
+      "Deadlines, Channels & Production Resilience",
+    ],
+    url: "https://how-grpc-works.vercel.app",
+    shotAlt:
+      "A Lesson from How gRPC Works: a Step guide, multiplexed HTTP/2 streams on the Stage, and the code beside it",
+  },
+  {
+    slug: "how-go-concurrency-works",
+    stageVideo: true,
+    title: "How Go Concurrency Works",
+    summary:
+      "Watch goroutines, the G-M-P scheduler, channel ring buffers, and select statements run step by step — with short Go code beside every Step.",
+    modules: [
+      "Goroutines & the GMP Scheduler",
+      "Channels Under the Hood",
+      "Select & Coordination Patterns",
+    ],
+    url: "https://how-go-concurrency-works.vercel.app",
+    shotAlt:
+      "A Lesson from How Go Concurrency Works: a Step guide, worker pool channels and goroutines on the Stage, and the Go code beside it",
+  },
+  {
+    slug: "how-vuejs-works",
+    stageVideo: true,
+    title: "How Vue.js Works",
+    summary:
+      "Watch Proxies track dependencies, the template compiler stamp PatchFlags and flatten Block Trees, and the renderer diff keyed lists and flush microtasks — with Vue code beside every Step.",
+    modules: [
+      "Reactivity Engine",
+      "Template Compiler & Render Functions",
+      "Virtual DOM Renderer & Async Scheduler",
+    ],
+    url: "https://how-vuejs-works.vercel.app",
+    shotAlt:
+      "A Lesson from How Vue.js Works: a Step guide, reactive refs and lazy computed caching on the Stage, and the Vue code beside it",
+  },
+  {
+    slug: "how-zod-validation-works",
+    stageVideo: true,
+    title: "How Zod Validation Works",
+    summary:
+      "Watch unknown inputs travel through Zod v4 schemas, type gates, constraint checks, unknown key policies, coercion, and transforms — with TypeScript code beside every Step.",
+    modules: [
+      "Schemas & Parsing",
+      "Nested Structures, Paths & Errors",
+      "Coercion, Transforms & Refinements",
+    ],
+    url: "https://how-zod-validation-works.vercel.app",
+    shotAlt:
+      "A Lesson from How Zod Validation Works: a Step guide, object key policies and parsing gates on the Stage, and the TypeScript code beside it",
+  },
+  {
+    slug: "how-ai-models-are-trained",
+    stageVideo: true,
+    title: "How AI Models Are Trained",
+    summary:
+      "Watch weights, gradients, mixed-precision memory, pretraining, LoRA, and DPO move through real PyTorch training steps — with Python code beside every Step.",
+    modules: [
+      "The Training Loop",
+      "Scaling Training",
+      "From Base Model to Assistant",
+    ],
+    url: "https://how-ai-models-are-trained.vercel.app",
+    shotAlt:
+      "A Lesson from How AI Models Are Trained: a Step guide, forward pass tensors and loss computation on the Stage, and the PyTorch code beside it",
+  },
+  {
+    slug: "how-jit-compiler-works",
+    stageVideo: true,
+    title: "How a JIT Compiler Works",
+    summary:
+      "Watch bytecode warm up through compilation tiers, hidden classes lock into inline caches, and speculative type guards speed up or bail out — with code beside every Step.",
+    modules: [
+      "From Source to Tiered Machine Code",
+      "Shapes, Inline Caches & Feedback",
+      "Speculative Optimisation & Deoptimisation",
+    ],
+    url: "https://how-jit-compiler-works.vercel.app",
+    shotAlt:
+      "A Lesson from How a JIT Compiler Works: a Step guide, bytecode interpreter and tiered JIT compiler on the Stage, and the JavaScript code beside it",
+  },
+  {
+    slug: "how-svelte-works",
+    stageVideo: true,
+    title: "How Svelte Works",
+    summary:
+      "Watch the Svelte 5 compiler turn components into cloned DOM templates, fine-grained runes signal graphs, and direct DOM updates — with Svelte code beside every Step.",
+    modules: [
+      "The compiler",
+      "Runes and signals",
+      "Blocks and the DOM",
+    ],
+    url: "https://how-svelte-works.vercel.app",
+    shotAlt:
+      "A Lesson from How Svelte Works: a Step guide, compiled templates and DOM cloning on the Stage, and the Svelte code beside it",
+  },
+  {
     slug: "how-music-recognition-works",
     stageVideo: true,
     title: "How Music Recognition Works",

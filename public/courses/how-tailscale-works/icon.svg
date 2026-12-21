@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <style>svg{--c:#c05042;--m:#6e6a67}</style>
+  <circle cx="56" cy="56" r="24" fill="var(--c)"/>
+  <circle cx="56" cy="128" r="24" fill="var(--m)"/>
+  <circle cx="56" cy="200" r="24" fill="var(--m)"/>
+  <circle cx="128" cy="56" r="24" fill="var(--c)"/>
+  <circle cx="128" cy="128" r="24" fill="var(--c)"/>
+  <circle cx="128" cy="200" r="24" fill="var(--c)"/>
+  <circle cx="200" cy="56" r="24" fill="var(--c)"/>
+  <circle cx="200" cy="128" r="24" fill="var(--m)"/>
+  <circle cx="200" cy="200" r="24" fill="var(--m)"/>
+</svg>
