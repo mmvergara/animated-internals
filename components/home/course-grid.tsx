@@ -4,28 +4,8 @@ import { ArrowUpRightIcon, SearchIcon } from "lucide-react"
 import { useMemo, useState, type ReactNode } from "react"
 
 import { Mark, Shot } from "@/components/home/course-media"
-import { COURSES, type Course } from "@/lib/courses"
+import { COURSES, TOPICS, type Course, type Topic } from "@/lib/courses"
 import { cn } from "@/lib/utils"
-
-const TOPICS = ["AI", "Skills", "Web", "Systems"] as const
-type Topic = (typeof TOPICS)[number]
-
-const TOPIC: Record<string, Topic> = {
-  "how-mongodb-works": "Systems",
-  "how-redis-works": "Systems",
-  "how-nginx-works": "Systems",
-  "how-superpowers-works": "Skills",
-  "how-mattpocock-skills-work": "Skills",
-  "how-llms-work": "AI",
-  "inside-ai-agents": "AI",
-  "how-react-works": "Web",
-  "how-event-loop-works": "Web",
-  "how-pstack-works": "Skills",
-  "how-git-works": "Systems",
-  "how-containers-work": "Systems",
-}
-
-const topicOf = (c: Course) => TOPIC[c.slug] ?? "Systems"
 
 function matches(c: Course, q: string) {
   const s = q.trim().toLowerCase()
@@ -38,7 +18,7 @@ function useCourses() {
   const list = useMemo(
     () =>
       COURSES.filter(
-        (c) => matches(c, query) && (!topic || topicOf(c) === topic)
+        (c) => matches(c, query) && (!topic || c.topics.includes(topic))
       ),
     [query, topic]
   )

@@ -1,6 +1,19 @@
+/** Course categories, in the order the home page's filter shows them. */
+export const TOPICS = [
+  "AI",
+  "Skills",
+  "Web",
+  "Networking",
+  "DevOps",
+  "Systems",
+] as const
+export type Topic = (typeof TOPICS)[number]
+
 export type Course = {
   slug: string
   title: string
+  /** Every category the Course is listed under; at least one. */
+  topics: [Topic, ...Topic[]]
   summary: string
   /** Module titles, in the order the Course teaches them. */
   modules: string[]
@@ -17,6 +30,7 @@ export const COURSES: Course[] = [
     slug: "how-webrtc-works",
     stageVideo: true,
     title: "How WebRTC Works",
+    topics: ["Web", "Networking"],
     summary:
       "Watch SDP offers cross a signaling server, STUN discover public addresses, ICE punch through NATs, TURN relay what gets blocked, and DTLS-SRTP encrypt the call — with code beside every Step.",
     modules: [
@@ -32,6 +46,7 @@ export const COURSES: Course[] = [
     slug: "how-image-generation-works",
     stageVideo: true,
     title: "How Image Generation Works",
+    topics: ["AI"],
     summary:
       "Watch pure noise turn into a picture through noise schedules, U-Net skip connections, VAE latents, cross-attention, and classifier-free guidance — with the math and Python beside every Step.",
     modules: [
@@ -47,6 +62,7 @@ export const COURSES: Course[] = [
     slug: "how-webassembly-works",
     stageVideo: true,
     title: "How WebAssembly Works",
+    topics: ["Web", "Systems"],
     summary:
       "Watch .wasm bytes get validated and compiled, values push and pop on the operand stack, and linear memory fill and grow — with the text format and JavaScript host beside every Step.",
     modules: [
@@ -62,6 +78,7 @@ export const COURSES: Course[] = [
     slug: "how-dns-works",
     stageVideo: true,
     title: "How DNS Works",
+    topics: ["Networking", "Web"],
     summary:
       "Follow one lookup from stub resolver to recursive resolver, root, TLD, and authoritative server, through referrals, TTL caches, and wire format — with dig output and zone files beside every Step.",
     modules: [
@@ -77,6 +94,7 @@ export const COURSES: Course[] = [
     slug: "how-kubernetes-works",
     stageVideo: true,
     title: "How Kubernetes Works",
+    topics: ["DevOps", "Systems"],
     summary:
       "Watch the API server, etcd, scheduler, kubelet, and ReplicaSets place Pods on Nodes, kill them, and replace them — with YAML manifests and kubectl output beside every Step.",
     modules: [
@@ -92,6 +110,7 @@ export const COURSES: Course[] = [
     slug: "how-openapi-works",
     stageVideo: true,
     title: "How OpenAPI Works",
+    topics: ["Web"],
     summary:
       "Watch OpenAPI 3.1 JSON documents resolve paths, serialize parameters, dereference $ref pointers, validate JSON Schema 2020-12 payloads, and drive Swagger UI and typed SDKs — with code beside every Step.",
     modules: [
@@ -107,6 +126,7 @@ export const COURSES: Course[] = [
     slug: "how-firebase-works",
     stageVideo: true,
     title: "How Firebase Works",
+    topics: ["Web", "Systems"],
     summary:
       "Watch Cloud Firestore, composite indexes, offline sync, Auth ID tokens, Security Rules, transactions, and Cloud Functions work step by step — with code beside every Step.",
     modules: [
@@ -122,6 +142,7 @@ export const COURSES: Course[] = [
     slug: "how-effectjs-works",
     stageVideo: true,
     title: "How EffectJS Works",
+    topics: ["Web"],
     summary:
       "Watch lazy Effect<A, E, R> blueprints, typed error channels, Layer graphs, Scopes, and structured Fiber concurrency run step by step — with code beside every Step.",
     modules: [
@@ -137,6 +158,7 @@ export const COURSES: Course[] = [
     slug: "how-tailscale-works",
     stageVideo: true,
     title: "How Tailscale Works",
+    topics: ["Networking", "DevOps"],
     summary:
       "Watch control-plane NetMaps, Quad100 MagicDNS, STUN/DISCO/DERP NAT traversal, Birthday Paradox probing, and distributed ACL Packet Filters run step by step — with config and code beside every Step.",
     modules: [
@@ -152,6 +174,7 @@ export const COURSES: Course[] = [
     slug: "how-terraform-works",
     stageVideo: true,
     title: "How Terraform Works",
+    topics: ["DevOps"],
     summary:
       "Watch Terraform turn HCL blocks into a dependency DAG, drive provider plugins over gRPC, compute three-way state diffs, and lock remote backends — with HCL beside every Step.",
     modules: [
@@ -167,6 +190,7 @@ export const COURSES: Course[] = [
     slug: "how-cloudflare-pages-works",
     stageVideo: true,
     title: "How Cloudflare Pages Works",
+    topics: ["DevOps", "Web"],
     summary:
       "Watch Git pushes compile into immutable deployments, see _redirects and _headers evaluate in order, and trace Pages Functions and middleware at the edge — with code beside every Step.",
     modules: [
@@ -182,6 +206,7 @@ export const COURSES: Course[] = [
     slug: "how-sentry-works",
     stageVideo: true,
     title: "How Sentry Works",
+    topics: ["DevOps", "Web"],
     summary:
       "Watch how Sentry captures errors, packs Envelopes, scrubs PII in Relay, symbolicates source maps, groups issues, and traces distributed performance — with code beside every Step.",
     modules: [
@@ -197,13 +222,10 @@ export const COURSES: Course[] = [
     slug: "how-rust-ownership-works",
     stageVideo: true,
     title: "How Rust Ownership Works",
+    topics: ["Systems"],
     summary:
       "Watch stack frames, heap buffers, moves, shared and mutable borrows, and compile-time lifetimes guarantee memory safety in Rust — with Rust code beside every Step.",
-    modules: [
-      "Ownership",
-      "Borrowing & References",
-      "Lifetimes",
-    ],
+    modules: ["Ownership", "Borrowing & References", "Lifetimes"],
     url: "https://how-rust-ownership-works.vercel.app",
     shotAlt:
       "A Lesson from How Rust Ownership Works: a Step guide, stack frames, heap buffers and shared references on the Stage, and the Rust code beside it",
@@ -212,6 +234,7 @@ export const COURSES: Course[] = [
     slug: "how-grpc-works",
     stageVideo: true,
     title: "How gRPC Works",
+    topics: ["Networking", "Systems"],
     summary:
       "Watch Protobuf wire bytes, HTTP/2 stream multiplexing, streaming modes, deadlines, retries, and L7 load balancing run step by step — with .proto and code beside every Step.",
     modules: [
@@ -227,6 +250,7 @@ export const COURSES: Course[] = [
     slug: "how-go-concurrency-works",
     stageVideo: true,
     title: "How Go Concurrency Works",
+    topics: ["Systems"],
     summary:
       "Watch goroutines, the G-M-P scheduler, channel ring buffers, and select statements run step by step — with short Go code beside every Step.",
     modules: [
@@ -242,6 +266,7 @@ export const COURSES: Course[] = [
     slug: "how-vuejs-works",
     stageVideo: true,
     title: "How Vue.js Works",
+    topics: ["Web"],
     summary:
       "Watch Proxies track dependencies, the template compiler stamp PatchFlags and flatten Block Trees, and the renderer diff keyed lists and flush microtasks — with Vue code beside every Step.",
     modules: [
@@ -257,6 +282,7 @@ export const COURSES: Course[] = [
     slug: "how-zod-validation-works",
     stageVideo: true,
     title: "How Zod Validation Works",
+    topics: ["Web"],
     summary:
       "Watch unknown inputs travel through Zod v4 schemas, type gates, constraint checks, unknown key policies, coercion, and transforms — with TypeScript code beside every Step.",
     modules: [
@@ -272,6 +298,7 @@ export const COURSES: Course[] = [
     slug: "how-ai-models-are-trained",
     stageVideo: true,
     title: "How AI Models Are Trained",
+    topics: ["AI"],
     summary:
       "Watch weights, gradients, mixed-precision memory, pretraining, LoRA, and DPO move through real PyTorch training steps — with Python code beside every Step.",
     modules: [
@@ -287,6 +314,7 @@ export const COURSES: Course[] = [
     slug: "how-jit-compiler-works",
     stageVideo: true,
     title: "How a JIT Compiler Works",
+    topics: ["Systems", "Web"],
     summary:
       "Watch bytecode warm up through compilation tiers, hidden classes lock into inline caches, and speculative type guards speed up or bail out — with code beside every Step.",
     modules: [
@@ -302,13 +330,10 @@ export const COURSES: Course[] = [
     slug: "how-svelte-works",
     stageVideo: true,
     title: "How Svelte Works",
+    topics: ["Web"],
     summary:
       "Watch the Svelte 5 compiler turn components into cloned DOM templates, fine-grained runes signal graphs, and direct DOM updates — with Svelte code beside every Step.",
-    modules: [
-      "The compiler",
-      "Runes and signals",
-      "Blocks and the DOM",
-    ],
+    modules: ["The compiler", "Runes and signals", "Blocks and the DOM"],
     url: "https://how-svelte-works.vercel.app",
     shotAlt:
       "A Lesson from How Svelte Works: a Step guide, compiled templates and DOM cloning on the Stage, and the Svelte code beside it",
@@ -317,6 +342,7 @@ export const COURSES: Course[] = [
     slug: "how-music-recognition-works",
     stageVideo: true,
     title: "How Music Recognition Works",
+    topics: ["Systems"],
     summary:
       "Watch microphone audio turn into spectrograms, constellation peaks, combinatorial hash pairs, and time-offset histograms that match songs in milliseconds — with code beside every Step.",
     modules: [
@@ -332,6 +358,7 @@ export const COURSES: Course[] = [
     slug: "how-grok-bots-work",
     stageVideo: true,
     title: "How Grok Bots Work",
+    topics: ["AI"],
     summary:
       "Watch Grok Bots run multi-step workflows on persistent cloud computers, connect tools over MCP, isolate OAuth credentials, and coordinate in multi-bot squads — with code beside every Step.",
     modules: [
@@ -347,6 +374,7 @@ export const COURSES: Course[] = [
     slug: "how-ffmpeg-video-compression-works",
     stageVideo: true,
     title: "How FFmpeg Video Compression Works",
+    topics: ["Systems"],
     summary:
       "Watch FFmpeg and H.264 shrink raw YUV pixels into bitstreams through macroblocks, DCT quantization, motion vectors, I/P/B GOPs, and CRF rate control — with commands and code beside every Step.",
     modules: [
@@ -362,6 +390,7 @@ export const COURSES: Course[] = [
     slug: "how-javascript-closures-work",
     stageVideo: true,
     title: "How JavaScript Closures Work",
+    topics: ["Web"],
     summary:
       "Watch JavaScript closures capture lexical environment bindings, outlive call frames on the heap, and behave in loops, stale references, TDZ, and memory retention — with JS beside every Step.",
     modules: [
@@ -377,6 +406,7 @@ export const COURSES: Course[] = [
     slug: "how-speech-to-text-works",
     stageVideo: true,
     title: "How Speech-to-Text Works",
+    topics: ["AI"],
     summary:
       "Watch speech-to-text turn raw sound waves into transcripts through framing, log-Mel spectrograms, Conformer self-attention, CTC blank alignment, and beam decoding — with Python beside every Step.",
     modules: [
@@ -392,6 +422,7 @@ export const COURSES: Course[] = [
     slug: "how-vpn-tunnels-work",
     stageVideo: true,
     title: "How VPN Tunnels Work",
+    topics: ["Networking"],
     summary:
       "Watch WireGuard encapsulate IP packets in UDP, route by public key via Cryptokey Routing, complete 1-RTT Noise handshakes, and roam seamlessly across NAT — with configs and code beside every Step.",
     modules: [
@@ -407,6 +438,7 @@ export const COURSES: Course[] = [
     slug: "how-mcp-works",
     stageVideo: true,
     title: "How MCP Works",
+    topics: ["AI"],
     summary:
       "Watch the Model Context Protocol on the wire: Hosts, Clients, and Servers negotiating JSON-RPC 2.0 handshakes, tools, resources, prompts, and stdio/HTTP transports — with payloads beside every Step.",
     modules: [
@@ -422,6 +454,7 @@ export const COURSES: Course[] = [
     slug: "how-graphql-works",
     stageVideo: true,
     title: "How GraphQL Works",
+    topics: ["Web"],
     summary:
       "Watch GraphQL parse queries, validate against schemas, walk resolver trees, bubble Non-Null errors, and batch N+1 database lookups in one microtask tick with DataLoader — with code beside every Step.",
     modules: [
@@ -437,6 +470,7 @@ export const COURSES: Course[] = [
     slug: "how-netflix-works",
     stageVideo: true,
     title: "How Netflix Works",
+    topics: ["Systems", "Networking"],
     summary:
       "Watch studio video split into per-shot VMAF convex-hull encodes on Cosmos, recommendations balance offline, nearline, and online tiers, and Open Connect appliances stream bytes from inside your ISP — with TypeScript beside every Step.",
     modules: [
@@ -452,6 +486,7 @@ export const COURSES: Course[] = [
     slug: "how-browser-rendering-works",
     stageVideo: true,
     title: "How Browser Rendering Works",
+    topics: ["Web"],
     summary:
       "Watch bytes travel through Blink's Main Thread, LayoutNG, Paint, the Compositor Thread (cc), and Viz 256×256 GPU tiles to meet the 16.67 ms VSync budget — with HTML, CSS, and JS beside every Step.",
     modules: [
@@ -467,6 +502,7 @@ export const COURSES: Course[] = [
     slug: "how-github-actions-works",
     stageVideo: true,
     title: "How GitHub Actions Works",
+    topics: ["DevOps"],
     summary:
       "Watch events trigger workflows, jobs fan out across ephemeral runners, expressions interpolate before the shell starts, and token and OIDC boundaries hold — with real workflow YAML beside every Step.",
     modules: [
@@ -482,6 +518,7 @@ export const COURSES: Course[] = [
     slug: "how-stripe-works",
     stageVideo: true,
     title: "How Stripe Works",
+    topics: ["Web", "Systems"],
     summary:
       "Watch double-entry fund flows drain clearing vessels, power Data Quality scores, and drive immutable two-phase repairs — with runnable TypeScript beside every Step.",
     modules: [
@@ -497,6 +534,7 @@ export const COURSES: Course[] = [
     slug: "how-gitlab-works",
     stageVideo: true,
     title: "How GitLab Works",
+    topics: ["DevOps"],
     summary:
       "Watch Workhorse bypass Puma, trace Git pushes through Gitaly and Praefect, and see Runners pull CI/CD jobs, with real protocol traces beside every Step.",
     modules: [
@@ -512,6 +550,7 @@ export const COURSES: Course[] = [
     slug: "how-cloudflare-works",
     stageVideo: true,
     title: "How Cloudflare Works",
+    topics: ["Networking", "Web"],
     summary:
       "Follow a request across Cloudflare's global edge: BGP Anycast, Unimog L4 load balancing, eBPF/XDP DDoS absorption, Pingora, tiered caching, V8 isolates and Durable Objects.",
     modules: [
@@ -527,6 +566,7 @@ export const COURSES: Course[] = [
     slug: "how-discord-works",
     stageVideo: true,
     title: "How Discord Works",
+    topics: ["Systems", "Networking"],
     summary:
       "Watch how Discord stores and indexes trillions of messages: Snowflake IDs, 10-day buckets, ScyllaDB, Rust request coalescing, Elasticsearch cells and dimensional sharding.",
     modules: [
@@ -542,6 +582,7 @@ export const COURSES: Course[] = [
     slug: "how-rabbitmq-works",
     stageVideo: true,
     title: "How RabbitMQ Works",
+    topics: ["Systems"],
     summary:
       "Follow messages from producers through exchanges and bindings into queues: direct, fanout and topic routing, competing consumers, acks, prefetch, dead-letter exchanges and quorum queues.",
     modules: [
@@ -557,6 +598,7 @@ export const COURSES: Course[] = [
     slug: "how-kafka-works",
     stageVideo: true,
     title: "How Kafka Works",
+    topics: ["Systems"],
     summary:
       "Watch Gregor stamp every Record with an Offset and file it in the log: Partitions, Consumer groups, rebalancing and replication, with the real output of a Kafka broker beside every Step.",
     modules: ["The log", "Consumer groups", "Replication"],
@@ -568,6 +610,7 @@ export const COURSES: Course[] = [
     slug: "how-sqlite-works",
     stageVideo: true,
     title: "How SQLite Works",
+    topics: ["Systems"],
     summary:
       "Watch a query travel from your app to one file of Pages: B-trees, indexes, bytecode and the journal, with short SQL beside every Step.",
     modules: [
@@ -583,6 +626,7 @@ export const COURSES: Course[] = [
     slug: "how-nginx-works",
     stageVideo: true,
     title: "How Nginx Works",
+    topics: ["Systems", "Networking", "DevOps"],
     summary:
       "Follow a request through a telephone exchange: how nginx answers many connections with one Worker, picks the Server block and Location, proxies to App servers and balances load, with the configuration beside every Step.",
     modules: ["Answering a request", "Reverse proxy", "Load balancing"],
@@ -594,6 +638,7 @@ export const COURSES: Course[] = [
     slug: "how-mongodb-works",
     stageVideo: true,
     title: "How MongoDB Works",
+    topics: ["Systems"],
     summary:
       "Follow Documents into a Collection, see how an Index spares MongoDB a full scan, and watch an aggregation pipeline reshape them, with a mongosh session beside every Step.",
     modules: ["Documents and collections", "Indexes", "Aggregation pipeline"],
@@ -605,6 +650,7 @@ export const COURSES: Course[] = [
     slug: "how-redis-works",
     stageVideo: true,
     title: "How Redis Works",
+    topics: ["Systems"],
     summary:
       "Watch how Redis serves one Command at a time, packs its data types in memory, and expires or evicts Keys, with a redis-cli session beside every Step.",
     modules: ["One server, one thread", "Data types", "Expiry and eviction"],
@@ -616,6 +662,7 @@ export const COURSES: Course[] = [
     slug: "how-superpowers-works",
     stageVideo: true,
     title: "How Superpowers Works",
+    topics: ["Skills", "AI"],
     summary:
       "See why your coding agent stops to ask first: Superpowers skills that fire on their own, design docs and plans, red-then-green tests, a fresh subagent per task and evidence before claims.",
     modules: [
@@ -631,6 +678,7 @@ export const COURSES: Course[] = [
     slug: "how-pstack-works",
     stageVideo: true,
     title: "How pstack Works",
+    topics: ["Skills", "AI"],
     summary:
       "Follow one request through pstack's agent skills: routing to a playbook, a Lead and its Delegates, worktrees, arena and swarm runs, repro-first fixes and proof before the PR.",
     modules: ["The front door", "One Lead, many agents", "Prove it, then ship"],
@@ -642,6 +690,7 @@ export const COURSES: Course[] = [
     slug: "how-mattpocock-skills-work",
     stageVideo: true,
     title: "How Matt Pocock's Skills Work",
+    topics: ["Skills", "AI"],
     summary:
       "Follow an idea through Matt Pocock's agent skills: grilling, a shared language, specs, tickets, test-driven implementation and code review.",
     modules: [
@@ -661,6 +710,7 @@ export const COURSES: Course[] = [
     slug: "how-git-works",
     stageVideo: true,
     title: "How Git Works",
+    topics: ["Systems", "DevOps"],
     summary:
       "Watch Git store your files as objects, move branches, merge, rebase, undo and rewrite history, in a real repository with real commit IDs.",
     modules: [
@@ -680,6 +730,7 @@ export const COURSES: Course[] = [
     slug: "how-containers-work",
     stageVideo: true,
     title: "How Containers Work",
+    topics: ["Systems", "DevOps"],
     summary:
       "Watch Images get built, Containers start and Pods find a Node: namespaces, cgroups, Layers, networking and Kubernetes scheduling.",
     modules: [
@@ -699,6 +750,7 @@ export const COURSES: Course[] = [
     slug: "how-llms-work",
     stageVideo: true,
     title: "How LLMs Work",
+    topics: ["AI"],
     summary:
       "Follow your text through a large language model: Tokens, embeddings, attention, the transformer block, sampling and fast generation.",
     modules: [
@@ -718,6 +770,7 @@ export const COURSES: Course[] = [
     slug: "how-event-loop-works",
     stageVideo: true,
     title: "How the Event Loop Works",
+    topics: ["Web"],
     summary:
       "Watch JavaScript decide what runs next: the call stack, tasks and microtasks, promises, rendering, Node's phases, the thread pool and workers.",
     modules: [
@@ -736,6 +789,7 @@ export const COURSES: Course[] = [
     slug: "inside-ai-agents",
     stageVideo: true,
     title: "Inside AI Agents",
+    topics: ["AI"],
     summary:
       "Follow every Message between your code, the Model and its Tools: model calls, the agent loop, tools, context, RAG, MCP and sub-agents.",
     modules: [
@@ -754,6 +808,7 @@ export const COURSES: Course[] = [
     slug: "how-react-works",
     stageVideo: true,
     title: "How React Works",
+    topics: ["Web"],
     summary:
       "Watch React render, diff and commit: JSX, rendering, reconciliation, state, hooks and effects, with the component's code beside every Step.",
     modules: [
