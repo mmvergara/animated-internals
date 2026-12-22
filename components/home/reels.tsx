@@ -37,7 +37,7 @@ export function Reels() {
                 >
                   <div
                     className={`flex flex-col gap-4 [transform-style:preserve-3d] ${c % 2 ? "column-down" : "column-up"}`}
-                    style={{ animationDuration: `${50 + c * 6}s` }}
+                    style={{ animationDuration: `${70 + c * 8}s` }}
                   >
                     {[false, true].map((copy) =>
                       col.map((course, i) => (

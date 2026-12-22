@@ -1,10 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <polygon points="16,2.2 26.8,7.4 29.4,19.1 22,28.5 10,28.5 2.6,19.1 5.2,7.4" fill="#097fe8" />
-  <circle cx="16" cy="16" r="4" fill="#ffffff" />
-  <polygon points="16,6.4 18.8,8.0 18.8,11.2 16,12.8 13.2,11.2 13.2,8.0" fill="#ffffff" opacity="0.92" />
-  <polygon points="23.6,19.4 23.6,22.6 20.8,24.2 18.0,22.6 18.0,19.4 20.8,17.8" fill="#ffffff" opacity="0.92" />
-  <polygon points="14.0,19.4 14.0,22.6 11.2,24.2 8.4,22.6 8.4,19.4 11.2,17.8" fill="#ffffff" opacity="0.92" />
-  <line x1="16" y1="12.2" x2="16" y2="14" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" />
-  <line x1="18.8" y1="17.8" x2="20.2" y2="19.0" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" />
-  <line x1="13.2" y1="17.8" x2="11.8" y2="19.0" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <path fill="#097fe8" d="M53.19 11.21Q64.00 6.00 74.81 11.21L100.10 23.38Q110.91 28.59 113.58 40.29L119.83 67.65Q122.50 79.35 115.01 88.73L97.51 110.68Q90.03 120.06 78.03 120.06L49.97 120.06Q37.97 120.06 30.49 110.68L12.99 88.73Q5.50 79.35 8.17 67.65L14.42 40.29Q17.09 28.59 27.90 23.38Z" />
+  <path stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" d="M64.00 66.00L64.00 36.00M64.00 66.00L87.45 47.30M64.00 66.00L93.25 72.68M64.00 66.00L77.02 93.03M64.00 66.00L50.98 93.03M64.00 66.00L34.75 72.68M64.00 66.00L40.55 47.30" />
+  <g fill="#ffffff">
+    <circle cx="64.00" cy="29.00" r="7" />
+    <circle cx="92.93" cy="42.93" r="7" />
+    <circle cx="100.07" cy="74.23" r="7" />
+    <circle cx="80.05" cy="99.34" r="7" />
+    <circle cx="47.95" cy="99.34" r="7" />
+    <circle cx="27.93" cy="74.23" r="7" />
+    <circle cx="35.07" cy="42.93" r="7" />
+    <circle cx="64" cy="66" r="11" />
+  </g>
 </svg>
