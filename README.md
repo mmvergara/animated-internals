@@ -49,6 +49,11 @@ The hero columns, image domains and `/api/courses` all follow from `COURSES`.
 
 ## Courses
 
+- [How WebRTC Works](https://how-webrtc-works.vercel.app): SDP offers and answers, NAT traversal with ICE, STUN and TURN, DTLS-SRTP encryption, and data channels.
+- [How Image Generation Works](https://how-image-generation-works.vercel.app): diffusion models, noise schedules, U-Nets, samplers, VAE latents, cross-attention, and guidance.
+- [How WebAssembly Works](https://how-webassembly-works.vercel.app): binary sections, streaming compilation, the operand stack, control flow, linear memory, and traps.
+- [How DNS Works](https://how-dns-works.vercel.app): recursive resolution, delegation and glue, zone files, TTL and negative caching, wire format, and EDNS0.
+- [How Kubernetes Works](https://how-kubernetes-works.vercel.app): the control loop, scheduling, probes, OOM kills, graceful termination, ReplicaSets, and rolling updates.
 - [How OpenAPI Works](https://how-openapi-works.vercel.app): OpenAPI 3.1 paths, parameter serialization, `$ref` pointers, JSON Schema 2020-12 composition, and Swagger UI / SDK generation.
 - [How Firebase Works](https://how-firebase-works.vercel.app): Cloud Firestore indexes, offline sync, Auth ID tokens, Security Rules, transactions, and Cloud Functions.
 - [How EffectJS Works](https://how-effectjs-works.vercel.app): lazy `Effect<A, E, R>` blueprints, typed error channels, Layer graphs, Scopes, and structured Fiber concurrency.

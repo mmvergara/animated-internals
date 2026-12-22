@@ -14,6 +14,81 @@ export type Course = {
 /** Deployed courses, newest first. */
 export const COURSES: Course[] = [
   {
+    slug: "how-webrtc-works",
+    stageVideo: true,
+    title: "How WebRTC Works",
+    summary:
+      "Watch SDP offers cross a signaling server, STUN discover public addresses, ICE punch through NATs, TURN relay what gets blocked, and DTLS-SRTP encrypt the call — with code beside every Step.",
+    modules: [
+      "Peer Connections & Signaling (SDP)",
+      "NAT Traversal: ICE, STUN & TURN",
+      "Encrypted Media & Data Channels",
+    ],
+    url: "https://how-webrtc-works.vercel.app",
+    shotAlt:
+      "A Lesson from How WebRTC Works: a Step guide, NAT hole punching between two peers on the Stage, and the TypeScript code beside it",
+  },
+  {
+    slug: "how-image-generation-works",
+    stageVideo: true,
+    title: "How Image Generation Works",
+    summary:
+      "Watch pure noise turn into a picture through noise schedules, U-Net skip connections, VAE latents, cross-attention, and classifier-free guidance — with the math and Python beside every Step.",
+    modules: [
+      "Noise & Reverse Diffusion",
+      "Latent Space & VAE Compression",
+      "Prompt Conditioning & Guidance",
+    ],
+    url: "https://how-image-generation-works.vercel.app",
+    shotAlt:
+      "A Lesson from How Image Generation Works: a Step guide, a U-Net predicting the noise on the Stage, and the Python code beside it",
+  },
+  {
+    slug: "how-webassembly-works",
+    stageVideo: true,
+    title: "How WebAssembly Works",
+    summary:
+      "Watch .wasm bytes get validated and compiled, values push and pop on the operand stack, and linear memory fill and grow — with the text format and JavaScript host beside every Step.",
+    modules: [
+      "Binary format and compilation",
+      "The stack machine",
+      "Linear memory and safety",
+    ],
+    url: "https://how-webassembly-works.vercel.app",
+    shotAlt:
+      "A Lesson from How WebAssembly Works: a Step guide, values stacking on the operand stack on the Stage, and the WebAssembly text format beside it",
+  },
+  {
+    slug: "how-dns-works",
+    stageVideo: true,
+    title: "How DNS Works",
+    summary:
+      "Follow one lookup from stub resolver to recursive resolver, root, TLD, and authoritative server, through referrals, TTL caches, and wire format — with dig output and zone files beside every Step.",
+    modules: [
+      "The Resolution Walk",
+      "Records, Caching, and Negative Answers",
+      "Wire Format, Transport, and Privacy",
+    ],
+    url: "https://how-dns-works.vercel.app",
+    shotAlt:
+      "A Lesson from How DNS Works: a Step guide, a TLD referral on the Stage, and the dig trace beside it",
+  },
+  {
+    slug: "how-kubernetes-works",
+    stageVideo: true,
+    title: "How Kubernetes Works",
+    summary:
+      "Watch the API server, etcd, scheduler, kubelet, and ReplicaSets place Pods on Nodes, kill them, and replace them — with YAML manifests and kubectl output beside every Step.",
+    modules: [
+      "Desired State & Scheduling",
+      "Probes, Restarts & Graceful Termination",
+      "Controllers & Self-Healing Replacement",
+    ],
+    url: "https://how-kubernetes-works.vercel.app",
+    shotAlt:
+      "A Lesson from How Kubernetes Works: a Step guide, a rolling update across three Nodes on the Stage, and the Deployment YAML beside it",
+  },
+  {
     slug: "how-openapi-works",
     stageVideo: true,
     title: "How OpenAPI Works",
