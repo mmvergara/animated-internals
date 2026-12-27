@@ -352,7 +352,7 @@ export const COURSES: Course[] = [
     ],
     url: "https://how-music-recognition-works.vercel.app",
     shotAlt:
-      "A Lesson from How Music Recognition Works: a Step guide, STFT spectrogram and constellation peaks on the Stage and the Python code below",
+      "A Lesson from How Music Recognition Works: a Step guide, STFT spectrogram and constellation peaks on the Stage and the TypeScript code below",
   },
   {
     slug: "how-grok-bots-work",
