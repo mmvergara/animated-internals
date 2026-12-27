@@ -26,12 +26,16 @@ export function Mark({ slug, className }: { slug: string; className: string }) {
 
 type Screen = "lesson" | "home"
 
-/** Raised when a Course retakes a screenshot, so the image optimizer fetches it again. */
-const SCREEN_VERSION = { home: "35", lesson: "1" }
+/**
+ * Screenshot versions for Courses without their own `shotVersion`. Changing these makes the
+ * image optimizer redo every Course's screenshots, which uses up the monthly transformation quota.
+ */
+const DEFAULT_VERSION = { home: 35, lesson: 1 }
 
 /** Served by each Course's own site at `/screens/{lesson,home}-{light,dark}.png`; the image optimizer caches the resized copies. */
 function shotUrl(course: Course, screen: Screen, theme: "light" | "dark") {
-  return `${course.url}/screens/${screen}-${theme}.png?v=${SCREEN_VERSION[screen]}`
+  const version = course.shotVersion?.[screen] ?? DEFAULT_VERSION[screen]
+  return `${course.url}/screens/${screen}-${theme}.png?v=${version}`
 }
 
 export function Shot({

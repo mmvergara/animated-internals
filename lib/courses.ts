@@ -20,6 +20,8 @@ export type Course = {
   url: string
   /** Alt text for the Lesson screenshot the Course's own site serves at `/screens/lesson-{light,dark}.png`. */
   shotAlt: string
+  /** Raise a screen's number when this Course retakes that screenshot, so only its copies are optimized again. Unset, home is 35 and lesson is 1. */
+  shotVersion?: { home?: number; lesson?: number }
   /** The Course's site serves a looping clip of its Stage at `/screens/stage.mp4`; `scripts/make-clips.mjs` makes the small copy the home page plays. */
   stageVideo?: true
 }
